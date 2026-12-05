@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Disk Usage Analyzer
+Comment=Interactive sunburst disk usage and storage analyzer for VAXP OS
+Exec=disk-usage %f
+Icon=drive-harddisk
+Terminal=false
+Type=Application
+Categories=System;Filesystem;Utility;
+StartupWMClass=org.vaxp.disk-usage
+
