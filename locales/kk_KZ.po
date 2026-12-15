@@ -1,0 +1,105 @@
+# VAXP Disk Usage Analyzer — kk_KZ Translation
+msgid ""
+msgstr ""
+"Project-Id-Version: disk-usage 0.1.0\n"
+"Language: kk_KZ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Disk Usage Analyzer"
+msgstr "Диск пайдалану талдағышы"
+
+msgid "Disk Usage"
+msgstr "Диск пайдалануы"
+
+msgid "Parent Folder (Backspace)"
+msgstr "Ата-аналық қалта (Backspace)"
+
+msgid "Apparent"
+msgstr "Көрінетін"
+
+msgid "Allocated"
+msgstr "Бөлінген"
+
+msgid "Toggle Allocated vs Apparent Size"
+msgstr "Бөлінген және көрінетін өлшемді ауыстыру"
+
+msgid "Rescan (Ctrl+R)"
+msgstr "Қайта сканерлеу (Ctrl+R)"
+
+msgid "Scan Folder"
+msgstr "Қалтаны сканерлеу"
+
+msgid "Choose Folder to Analyze (Ctrl+O)"
+msgstr "Талдау үшін қалтаны таңдаңыз (Ctrl+O)"
+
+msgid "files"
+msgstr "файл"
+
+msgid "Scanning..."
+msgstr "Сканерленуде..."
+
+msgid "items"
+msgstr "элемент"
+
+msgid "Select folder"
+msgstr "Қалтаны таңдаңыз"
+
+msgid "CONTENTS (DOUBLE-CLICK TO OPEN)"
+msgstr "МАЗМҰНЫ (АШУ ҮШІН ЕКІ РЕТ ШЕРТІҢІЗ)"
+
+msgid "Size"
+msgstr "Өлшемі"
+
+msgid "Files"
+msgstr "Файлдар"
+
+msgid "Name"
+msgstr "Атауы"
+
+msgid "Inspect"
+msgstr "Тексеру"
+
+msgid "Show in Files"
+msgstr "Файлдарда көрсету"
+
+msgid "Confirm Delete"
+msgstr "Жоюды растау"
+
+msgid "Cancel"
+msgstr "Бас тарту"
+
+msgid "_File"
+msgstr "_Файл"
+
+msgid "_Scan Folder..."
+msgstr "_Қалтаны сканерлеу..."
+
+msgid "_Rescan"
+msgstr "_Қайта сканерлеу"
+
+msgid "_Quit"
+msgstr "_Шығу"
+
+msgid "_View"
+msgstr "_Көрініс"
+
+msgid "Show _Sidebar"
+msgstr "_Бүйірлік тақтаны көрсету"
+
+msgid "Show _Apparent Size"
+msgstr "_Көрінетін өлшемді көрсету"
+
+msgid "Theme: System"
+msgstr "Тақырып: Жүйелік"
+
+msgid "Theme: Light"
+msgstr "Тақырып: Ашық"
+
+msgid "Theme: Dark"
+msgstr "Тақырып: Қараңғы"
+
+msgid "Theme: Live"
+msgstr "Тақырып: Тірі"
+

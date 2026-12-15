@@ -1,0 +1,105 @@
+# VAXP Disk Usage Analyzer — ur_PK Translation
+msgid ""
+msgstr ""
+"Project-Id-Version: disk-usage 0.1.0\n"
+"Language: ur_PK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Disk Usage Analyzer"
+msgstr "ڈسک کے استعمال کا تجزیہ کار"
+
+msgid "Disk Usage"
+msgstr "ڈسک کا استعمال"
+
+msgid "Parent Folder (Backspace)"
+msgstr "بنیادی فولڈر (Backspace)"
+
+msgid "Apparent"
+msgstr "ظاہری"
+
+msgid "Allocated"
+msgstr "مختص کردہ"
+
+msgid "Toggle Allocated vs Apparent Size"
+msgstr "مختص کردہ بمقابلہ ظاہری سائز تبدیل کریں"
+
+msgid "Rescan (Ctrl+R)"
+msgstr "دوبارہ اسکین کریں (Ctrl+R)"
+
+msgid "Scan Folder"
+msgstr "فولڈر اسکین کریں"
+
+msgid "Choose Folder to Analyze (Ctrl+O)"
+msgstr "تجزیہ کے لیے فولڈر منتخب کریں (Ctrl+O)"
+
+msgid "files"
+msgstr "فائلیں"
+
+msgid "Scanning..."
+msgstr "اسکین ہو رہا ہے..."
+
+msgid "items"
+msgstr "اشیاء"
+
+msgid "Select folder"
+msgstr "فولڈر منتخب کریں"
+
+msgid "CONTENTS (DOUBLE-CLICK TO OPEN)"
+msgstr "مشمولات (کھولنے کے لیے دو بار کلک کریں)"
+
+msgid "Size"
+msgstr "سائز"
+
+msgid "Files"
+msgstr "فائلیں"
+
+msgid "Name"
+msgstr "نام"
+
+msgid "Inspect"
+msgstr "معائنہ کریں"
+
+msgid "Show in Files"
+msgstr "فائلوں میں دکھائیں"
+
+msgid "Confirm Delete"
+msgstr "حذف کرنے کی تصدیق کریں"
+
+msgid "Cancel"
+msgstr "منسوخ کریں"
+
+msgid "_File"
+msgstr "_فائل"
+
+msgid "_Scan Folder..."
+msgstr "_فولڈر اسکین کریں..."
+
+msgid "_Rescan"
+msgstr "_دوبارہ اسکین کریں"
+
+msgid "_Quit"
+msgstr "_باہر نکلیں"
+
+msgid "_View"
+msgstr "_منظر"
+
+msgid "Show _Sidebar"
+msgstr "_سائڈبار دکھائیں"
+
+msgid "Show _Apparent Size"
+msgstr "_ظاہری سائز دکھائیں"
+
+msgid "Theme: System"
+msgstr "تھیم: سسٹم"
+
+msgid "Theme: Light"
+msgstr "تھیم: ہلکا"
+
+msgid "Theme: Dark"
+msgstr "تھیم: گہرا"
+
+msgid "Theme: Live"
+msgstr "تھیم: لائیو"
+

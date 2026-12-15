@@ -1,0 +1,105 @@
+# VAXP Disk Usage Analyzer — uz_UZ Translation
+msgid ""
+msgstr ""
+"Project-Id-Version: disk-usage 0.1.0\n"
+"Language: uz_UZ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Disk Usage Analyzer"
+msgstr "Diskdan foydalanish tahlilchisi"
+
+msgid "Disk Usage"
+msgstr "Diskdan foydalanish"
+
+msgid "Parent Folder (Backspace)"
+msgstr "Yuqori jild (Backspace)"
+
+msgid "Apparent"
+msgstr "Ko'rinadigan"
+
+msgid "Allocated"
+msgstr "Ajratilgan"
+
+msgid "Toggle Allocated vs Apparent Size"
+msgstr "Ajratilgan va ko'rinadigan hajmni almashtirish"
+
+msgid "Rescan (Ctrl+R)"
+msgstr "Qayta skanerlash (Ctrl+R)"
+
+msgid "Scan Folder"
+msgstr "Jildni skanerlash"
+
+msgid "Choose Folder to Analyze (Ctrl+O)"
+msgstr "Tahlil qilish uchun jildni tanlang (Ctrl+O)"
+
+msgid "files"
+msgstr "fayl"
+
+msgid "Scanning..."
+msgstr "Skanerlanmoqda..."
+
+msgid "items"
+msgstr "element"
+
+msgid "Select folder"
+msgstr "Jildni tanlang"
+
+msgid "CONTENTS (DOUBLE-CLICK TO OPEN)"
+msgstr "TARKIB (OCHISH UCHUN IKKI MARTA BOSING)"
+
+msgid "Size"
+msgstr "Hajmi"
+
+msgid "Files"
+msgstr "Fayllar"
+
+msgid "Name"
+msgstr "Nomi"
+
+msgid "Inspect"
+msgstr "Tekshirish"
+
+msgid "Show in Files"
+msgstr "Fayllarda ko'rsatish"
+
+msgid "Confirm Delete"
+msgstr "O'chirishni tasdiqlash"
+
+msgid "Cancel"
+msgstr "Bekor qilish"
+
+msgid "_File"
+msgstr "_Fayl"
+
+msgid "_Scan Folder..."
+msgstr "_Jildni skanerlash..."
+
+msgid "_Rescan"
+msgstr "_Qayta skanerlash"
+
+msgid "_Quit"
+msgstr "_Chiqish"
+
+msgid "_View"
+msgstr "_Ko'rinish"
+
+msgid "Show _Sidebar"
+msgstr "_Yon panelni ko'rsatish"
+
+msgid "Show _Apparent Size"
+msgstr "_Ko'rinadigan hajmni ko'rsatish"
+
+msgid "Theme: System"
+msgstr "Mavzu: Tizim"
+
+msgid "Theme: Light"
+msgstr "Mavzu: Yorug'"
+
+msgid "Theme: Dark"
+msgstr "Mavzu: Qorong'i"
+
+msgid "Theme: Live"
+msgstr "Mavzu: Jonli"
+

@@ -4,6 +4,7 @@
 ///        Volume Capacity Bars, Usage Bars, and Vector Toolbar Icons for VAXP Disk Usage Analyzer.
 
 #include "core/disk_scanner.hpp"
+#include "core/i18n.hpp"
 #include "enki/app/theme.hpp"
 #include "enki/rendering/canvas.hpp"
 #include "enki/rendering/color.hpp"
@@ -270,8 +271,8 @@ inline WidgetPtr sunburstChartCanvas(const std::shared_ptr<FsNode>& root,
             Color accent_c = theme.accent;
             if (scanning) {
                 line1 = DiskScanner::formatBytes(live_bytes);
-                line2 = DiskScanner::formatCount(live_files) + " files";
-                line3 = "Scanning...";
+                line2 = DiskScanner::formatCount(live_files) + " " + i18n::tr("files");
+                line3 = i18n::tr("Scanning...");
             } else if (hovered && root) {
                 uint64_t hb = hovered->displayBytes(apparent);
                 uint64_t rb = std::max<uint64_t>(1, root->displayBytes(apparent));
@@ -286,10 +287,10 @@ inline WidgetPtr sunburstChartCanvas(const std::shared_ptr<FsNode>& root,
                 line1 = DiskScanner::formatBytes(root->displayBytes(apparent));
                 line2 = root->name;
                 if (line2.size() > 14) line2 = line2.substr(0, 13) + "…";
-                line3 = DiskScanner::formatCount(root->file_count) + " items";
+                line3 = DiskScanner::formatCount(root->file_count) + " " + i18n::tr("items");
             } else {
                 line1 = "—";
-                line2 = "Select folder";
+                line2 = i18n::tr("Select folder");
             }
 
             auto drawCentered = [&](const std::string& str, float y, float fsz, Color col, bool bold) {

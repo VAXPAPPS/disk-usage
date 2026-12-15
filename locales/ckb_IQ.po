@@ -1,0 +1,105 @@
+# VAXP Disk Usage Analyzer — ckb_IQ Translation
+msgid ""
+msgstr ""
+"Project-Id-Version: disk-usage 0.1.0\n"
+"Language: ckb_IQ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Disk Usage Analyzer"
+msgstr "شیکەرەوەی بەکارهێنانی دیسک"
+
+msgid "Disk Usage"
+msgstr "بەکارهێنانی دیسک"
+
+msgid "Parent Folder (Backspace)"
+msgstr "بوخچەی سەرەوە (Backspace)"
+
+msgid "Apparent"
+msgstr "دیار"
+
+msgid "Allocated"
+msgstr "تەرخانکراو"
+
+msgid "Toggle Allocated vs Apparent Size"
+msgstr "گۆڕینی قەبارەی تەرخانکراو بەرامبەر دیار"
+
+msgid "Rescan (Ctrl+R)"
+msgstr "پشکنینەوە (Ctrl+R)"
+
+msgid "Scan Folder"
+msgstr "پشکنینی بوخچە"
+
+msgid "Choose Folder to Analyze (Ctrl+O)"
+msgstr "بوخچەیەک هەڵبژێرە بۆ شیکردنەوە (Ctrl+O)"
+
+msgid "files"
+msgstr "پەڕگە"
+
+msgid "Scanning..."
+msgstr "دەپشکنرێت..."
+
+msgid "items"
+msgstr "بڕگە"
+
+msgid "Select folder"
+msgstr "بوخچە هەڵبژێرە"
+
+msgid "CONTENTS (DOUBLE-CLICK TO OPEN)"
+msgstr "ناوەڕۆک (دوو جار کرتە بکە بۆ کردنەوە)"
+
+msgid "Size"
+msgstr "قەبارە"
+
+msgid "Files"
+msgstr "پەڕگەکان"
+
+msgid "Name"
+msgstr "ناو"
+
+msgid "Inspect"
+msgstr "پشکنین"
+
+msgid "Show in Files"
+msgstr "پیشاندان لە پەڕگەکاندا"
+
+msgid "Confirm Delete"
+msgstr "سڕینەوە پشتڕاست بکەرەوە"
+
+msgid "Cancel"
+msgstr "پاشگەزبوونەوە"
+
+msgid "_File"
+msgstr "_پەڕگە"
+
+msgid "_Scan Folder..."
+msgstr "_پشکنینی بوخچە..."
+
+msgid "_Rescan"
+msgstr "_پشکنینەوە"
+
+msgid "_Quit"
+msgstr "_دەرچوون"
+
+msgid "_View"
+msgstr "_پیشاندان"
+
+msgid "Show _Sidebar"
+msgstr "پیشاندانی _شریتی لاوەکی"
+
+msgid "Show _Apparent Size"
+msgstr "پیشاندانی قەبارەی _دیار"
+
+msgid "Theme: System"
+msgstr "ڕووکار: سیستەم"
+
+msgid "Theme: Light"
+msgstr "ڕووکار: ڕووناک"
+
+msgid "Theme: Dark"
+msgstr "ڕووکار: تاریک"
+
+msgid "Theme: Live"
+msgstr "ڕووکار: زیندوو"
+

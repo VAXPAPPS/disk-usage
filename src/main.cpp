@@ -1,6 +1,7 @@
 /// @file main.cpp
 /// @brief VAXP Disk Usage Analyzer entry point.
 
+#include "core/i18n.hpp"
 #include "enki/app/app.hpp"
 #include "enki/rendering/color.hpp"
 #include "ui/disk_usage_app.hpp"
@@ -14,8 +15,10 @@ int main(int argc, char* argv[]) {
         initial_dir = argv[1];
     }
 
+    vdu::i18n::initialize();
+
     enki::AppConfig config;
-    config.title       = "Disk Usage Analyzer";
+    config.title       = vdu::i18n::tr("Disk Usage Analyzer");
     config.app_id      = "org.vaxp.disk-usage";
     config.width       = 1140;
     config.height      = 750;

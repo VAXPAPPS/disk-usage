@@ -1,0 +1,105 @@
+# VAXP Disk Usage Analyzer — sv_SE Translation
+msgid ""
+msgstr ""
+"Project-Id-Version: disk-usage 0.1.0\n"
+"Language: sv_SE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Disk Usage Analyzer"
+msgstr "Diskanvändningsanalys"
+
+msgid "Disk Usage"
+msgstr "Diskanvändning"
+
+msgid "Parent Folder (Backspace)"
+msgstr "Överordnad mapp (Backspace)"
+
+msgid "Apparent"
+msgstr "Skenbar"
+
+msgid "Allocated"
+msgstr "Allokerad"
+
+msgid "Toggle Allocated vs Apparent Size"
+msgstr "Växla mellan allokerad och skenbar storlek"
+
+msgid "Rescan (Ctrl+R)"
+msgstr "Skanna igen (Ctrl+R)"
+
+msgid "Scan Folder"
+msgstr "Skanna mapp"
+
+msgid "Choose Folder to Analyze (Ctrl+O)"
+msgstr "Välj mapp att analysera (Ctrl+O)"
+
+msgid "files"
+msgstr "filer"
+
+msgid "Scanning..."
+msgstr "Skannar..."
+
+msgid "items"
+msgstr "objekt"
+
+msgid "Select folder"
+msgstr "Välj mapp"
+
+msgid "CONTENTS (DOUBLE-CLICK TO OPEN)"
+msgstr "INNEHÅLL (DUBBELKLICKA FÖR ATT ÖPPNA)"
+
+msgid "Size"
+msgstr "Storlek"
+
+msgid "Files"
+msgstr "Filer"
+
+msgid "Name"
+msgstr "Namn"
+
+msgid "Inspect"
+msgstr "Inspektera"
+
+msgid "Show in Files"
+msgstr "Visa i Filer"
+
+msgid "Confirm Delete"
+msgstr "Bekräfta borttagning"
+
+msgid "Cancel"
+msgstr "Avbryt"
+
+msgid "_File"
+msgstr "_Arkiv"
+
+msgid "_Scan Folder..."
+msgstr "_Skanna mapp..."
+
+msgid "_Rescan"
+msgstr "_Skanna igen"
+
+msgid "_Quit"
+msgstr "_Avsluta"
+
+msgid "_View"
+msgstr "_Visa"
+
+msgid "Show _Sidebar"
+msgstr "Visa _sidopanel"
+
+msgid "Show _Apparent Size"
+msgstr "Visa _skenbar storlek"
+
+msgid "Theme: System"
+msgstr "Tema: System"
+
+msgid "Theme: Light"
+msgstr "Tema: Ljust"
+
+msgid "Theme: Dark"
+msgstr "Tema: Mörkt"
+
+msgid "Theme: Live"
+msgstr "Tema: Levande"
+

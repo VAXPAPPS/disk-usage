@@ -1,0 +1,105 @@
+# VAXP Disk Usage Analyzer — az_AZ Translation
+msgid ""
+msgstr ""
+"Project-Id-Version: disk-usage 0.1.0\n"
+"Language: az_AZ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Disk Usage Analyzer"
+msgstr "Disk İstifadəsi Təhlilçisi"
+
+msgid "Disk Usage"
+msgstr "Disk İstifadəsi"
+
+msgid "Parent Folder (Backspace)"
+msgstr "Üst Qovluq (Backspace)"
+
+msgid "Apparent"
+msgstr "Görünən"
+
+msgid "Allocated"
+msgstr "Ayrılmış"
+
+msgid "Toggle Allocated vs Apparent Size"
+msgstr "Ayrılmış və Görünən Ölçünü Dəyiş"
+
+msgid "Rescan (Ctrl+R)"
+msgstr "Yenidən skan et (Ctrl+R)"
+
+msgid "Scan Folder"
+msgstr "Qovluğu Skan Et"
+
+msgid "Choose Folder to Analyze (Ctrl+O)"
+msgstr "Təhlil üçün Qovluq Seçin (Ctrl+O)"
+
+msgid "files"
+msgstr "fayl"
+
+msgid "Scanning..."
+msgstr "Skan edilir..."
+
+msgid "items"
+msgstr "element"
+
+msgid "Select folder"
+msgstr "Qovluq seçin"
+
+msgid "CONTENTS (DOUBLE-CLICK TO OPEN)"
+msgstr "MƏZMUN (AÇMAQ ÜÇÜN İKİ DƏFƏ KLİKLƏYİN)"
+
+msgid "Size"
+msgstr "Ölçü"
+
+msgid "Files"
+msgstr "Fayllar"
+
+msgid "Name"
+msgstr "Ad"
+
+msgid "Inspect"
+msgstr "Yoxla"
+
+msgid "Show in Files"
+msgstr "Fayllarda Göstər"
+
+msgid "Confirm Delete"
+msgstr "Silməni Təsdiqlə"
+
+msgid "Cancel"
+msgstr "Ləğv et"
+
+msgid "_File"
+msgstr "_Fayl"
+
+msgid "_Scan Folder..."
+msgstr "_Qovluğu Skan Et..."
+
+msgid "_Rescan"
+msgstr "_Yenidən Skan Et"
+
+msgid "_Quit"
+msgstr "_Çıxış"
+
+msgid "_View"
+msgstr "_Görünüş"
+
+msgid "Show _Sidebar"
+msgstr "_Yan Paneli Göstər"
+
+msgid "Show _Apparent Size"
+msgstr "_Görünən Ölçünü Göstər"
+
+msgid "Theme: System"
+msgstr "Mövzu: Sistem"
+
+msgid "Theme: Light"
+msgstr "Mövzu: Açıq"
+
+msgid "Theme: Dark"
+msgstr "Mövzu: Tünd"
+
+msgid "Theme: Live"
+msgstr "Mövzu: Canlı"
+

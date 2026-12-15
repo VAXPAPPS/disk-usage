@@ -6,6 +6,7 @@
 #include "ui/disk_canvas.hpp"
 #include "core/disk_scanner.hpp"
 #include "core/global_menu_exporter.hpp"
+#include "core/i18n.hpp"
 #include "core/native_file_dialog.hpp"
 
 #include "enki/animation/ticker.hpp"
@@ -47,8 +48,9 @@ WidgetPtr makeEllipsisText(std::string str, TextStyle style, TextAlign align = T
     auto t = std::make_shared<Text>(std::move(str), std::move(style));
     t->max_lines  = 1;
     t->overflow   = TextOverflow::Ellipsis;
-    t->soft_wrap  = false;
-    t->text_align = align;
+    t->soft_wrap      = false;
+    t->text_align     = align;
+    t->text_direction = i18n::text_direction();
     return t;
 }
 
@@ -63,6 +65,13 @@ TooltipOptions transparentTooltipStyle(const ThemeData& theme) {
     opts.text_color       = theme.text;
     opts.font_size        = 11.5f;
     return opts;
+}
+
+WidgetPtr rtlRow(FlexboxProps opts) {
+    if (i18n::is_rtl()) {
+        std::reverse(opts.children.begin(), opts.children.end());
+    }
+    return row(std::move(opts));
 }
 
 // ── 4-Axis GPU Spring Reveal RenderBox for Floating Island Volumes Sidebar ──
@@ -165,6 +174,12 @@ public:
         volumes_   = DiskScanner::listMountedVolumes();
         quick_loc_ = DiskScanner::quickLocations();
         menu_exporter_.start(currentMenuState());
+
+        locale_slot_ = I18n::onLocaleChanged().connect([this](const Locale&) {
+            if (mounted()) {
+                setState([] {});
+            }
+        });
 
         if (auto* plat = Platform::instance()) {
             key_slot_ = plat->onKeyDown().connect([this](int key, int mods) {
@@ -312,6 +327,10 @@ public:
         if (auto* plat = Platform::instance()) {
             if (key_slot_ != 0) plat->onKeyDown().disconnect(key_slot_);
         }
+        if (locale_slot_ != 0) {
+            I18n::onLocaleChanged().disconnect(locale_slot_);
+            locale_slot_ = 0;
+        }
         menu_exporter_.stop();
         State::dispose();
     }
@@ -324,7 +343,7 @@ public:
             // ── Transparent Sovereign CSD Header (Mathematically Centered, Safe Window Controls) ──
             WidgetPtr leading = container({
                 .max_width = 180_px,
-                .child = row({
+                .child = rtlRow({
                     .align_items = Align::Center,
                     .gap = 10.0f,
                     .children = {
@@ -342,7 +361,7 @@ public:
                             }),
                             .on_tap = [this]() { toggleSidebar(); },
                         }),
-                        makeEllipsisText("Disk Usage", {
+                        makeEllipsisText(i18n::tr("Disk Usage"), {
                             .color = theme.text,
                             .font_size = 14.0f,
                             .font_weight = FontWeight::Bold,
@@ -363,7 +382,7 @@ public:
                         .height = 28_px,
                         .child = gfx::upArrowGlyph(can_up ? theme.text : theme.disabled_text, 14.0f),
                     }),
-                    "Parent Folder (Backspace)",
+                    i18n::tr("Parent Folder (Backspace)"),
                     transparentTooltipStyle(theme)),
                 .on_tap = [this]() { navigateUp(); },
             });
@@ -380,13 +399,13 @@ public:
                         .align = Alignment::Center,
                         .height = 28_px,
                         .padding = StyleInsets::symmetric(0.0f, 10.0f),
-                        .child = text(apparent_size_ ? "Apparent" : "Allocated", {
+                        .child = text(apparent_size_ ? i18n::tr("Apparent") : i18n::tr("Allocated"), {
                             .color = apparent_size_ ? theme.accent : theme.text,
                             .font_size = 11.5f,
                             .font_weight = FontWeight::Bold,
                         }),
                     }),
-                    "Toggle Allocated vs Apparent Size",
+                    i18n::tr("Toggle Allocated vs Apparent Size"),
                     transparentTooltipStyle(theme)),
                 .on_tap = [this]() { toggleApparentSize(); },
             });
@@ -402,7 +421,7 @@ public:
                         .height = 28_px,
                         .child = gfx::refreshGlyph(is_scanning_ ? theme.accent : theme.text, 14.0f),
                     }),
-                    "Rescan (Ctrl+R)",
+                    i18n::tr("Rescan (Ctrl+R)"),
                     transparentTooltipStyle(theme)),
                 .on_tap = [this]() { rescanCurrent(); },
             });
@@ -415,12 +434,12 @@ public:
                         .align = Alignment::Center,
                         .height = 28_px,
                         .padding = StyleInsets::symmetric(0.0f, 12.0f),
-                        .child = row({
+                        .child = rtlRow({
                             .align_items = Align::Center,
                             .gap = 6.0f,
                             .children = {
                                 gfx::folderGlyph(0xFFFFFFFF, 13.0f),
-                                text("Scan Folder", {
+                                text(i18n::tr("Scan Folder"), {
                                     .color = 0xFFFFFFFF,
                                     .font_size = 11.5f,
                                     .font_weight = FontWeight::Bold,
@@ -428,12 +447,12 @@ public:
                             },
                         }),
                     }),
-                    "Choose Folder to Analyze (Ctrl+O)",
+                    i18n::tr("Choose Folder to Analyze (Ctrl+O)"),
                     transparentTooltipStyle(theme)),
                 .on_tap = [this]() { triggerScanFolderDialog(); },
             });
 
-            WidgetPtr controls_cluster = row({
+            WidgetPtr controls_cluster = rtlRow({
                 .align_items = Align::Center,
                 .gap = 8.0f,
                 .children = {up_btn, size_mode_pill, rescan_btn, scan_btn},
@@ -479,7 +498,7 @@ public:
                 .child = buildWorkspace(cur, theme),
             });
 
-            WidgetPtr foreground = row({
+            WidgetPtr foreground = rtlRow({
                 .width = StyleValue::percent(100.0f),
                 .height = StyleValue::percent(100.0f),
                 .children = {sidebar_w, main_w},
@@ -506,7 +525,7 @@ public:
                 .content = body,
                 .titlebar_leading = leading,
                 .titlebar_title_widget = centered_bar,
-                .title = "Disk Usage Analyzer",
+                .title = i18n::tr("Disk Usage Analyzer"),
                 .border_color = dark ? 0x26FFFFFFu : 0x20000000u,
                 .background_color = theme.background,
                 .titlebar_background_color = Colors::Transparent,
@@ -831,7 +850,7 @@ private:
         });
 
         col_children.push_back(expanded({
-            .child = row({
+            .child = rtlRow({
                 .gap = 12.0f,
                 .width = StyleValue::percent(100.0f),
                 .height = StyleValue::percent(100.0f),
@@ -976,7 +995,7 @@ private:
             }));
         }
 
-        auto sortPill = [&](const char* lbl, int mode) -> WidgetPtr {
+        auto sortPill = [&](const std::string& lbl, int mode) -> WidgetPtr {
             const bool active = (sort_mode_ == mode);
             return gestureDetector({
                 .child = container({
@@ -1000,19 +1019,19 @@ private:
         };
 
         std::vector<WidgetPtr> card_kids;
-        card_kids.push_back(row({
+        card_kids.push_back(rtlRow({
             .justify_content = Justify::SpaceBetween,
             .align_items = Align::Center,
             .width = StyleValue::percent(100.0f),
             .children = {
-                text("CONTENTS (DOUBLE-CLICK TO OPEN)", {
+                text(i18n::tr("CONTENTS (DOUBLE-CLICK TO OPEN)"), {
                     .color = theme.disabled_text,
                     .font_size = 10.0f,
                     .font_weight = FontWeight::Bold,
                 }),
-                row({
+                rtlRow({
                     .gap = 5.0f,
-                    .children = {sortPill("Size", 0), sortPill("Files", 1), sortPill("Name", 2)},
+                    .children = {sortPill(i18n::tr("Size"), 0), sortPill(i18n::tr("Files"), 1), sortPill(i18n::tr("Name"), 2)},
                 }),
             },
         }));
@@ -1038,7 +1057,7 @@ private:
                         .color = theme_colors::withAlpha(theme.accent, dark ? 0.24f : 0.16f),
                         .border_radius = BorderRadius::circular(8.0f),
                         .padding = StyleInsets::symmetric(5.0f, 10.0f),
-                        .child = text("Inspect", {.color = theme.accent, .font_size = 11.5f, .font_weight = FontWeight::Bold}),
+                        .child = text(i18n::tr("Inspect"), {.color = theme.accent, .font_size = 11.5f, .font_weight = FontWeight::Bold}),
                     }),
                     .on_tap = [this, n = selected_node_]() { drillInto(n); },
                 }));
@@ -1049,7 +1068,7 @@ private:
                     .color = dark ? 0x1AFFFFFF : 0x10000000,
                     .border_radius = BorderRadius::circular(8.0f),
                     .padding = StyleInsets::symmetric(5.0f, 10.0f),
-                    .child = text("Show in Files", {.color = theme.text, .font_size = 11.5f}),
+                    .child = text(i18n::tr("Show in Files"), {.color = theme.text, .font_size = 11.5f}),
                 }),
                 .on_tap = [p = selected_node_->full_path]() { DiskScanner::openInFileManager(p); },
             }));
@@ -1061,7 +1080,7 @@ private:
                             .color = 0xFFEF4444,
                             .border_radius = BorderRadius::circular(8.0f),
                             .padding = StyleInsets::symmetric(5.0f, 10.0f),
-                            .child = text("Confirm Delete", {.color = 0xFFFFFFFF, .font_size = 11.5f, .font_weight = FontWeight::Bold}),
+                            .child = text(i18n::tr("Confirm Delete"), {.color = 0xFFFFFFFF, .font_size = 11.5f, .font_weight = FontWeight::Bold}),
                         }),
                         .on_tap = [this, p = selected_node_->full_path]() { performDelete(p, true); },
                     }));
@@ -1070,7 +1089,7 @@ private:
                             .color = dark ? 0x18FFFFFF : 0x0E000000,
                             .border_radius = BorderRadius::circular(8.0f),
                             .padding = StyleInsets::symmetric(5.0f, 8.0f),
-                            .child = text("Cancel", {.color = theme.text, .font_size = 11.5f}),
+                            .child = text(i18n::tr("Cancel"), {.color = theme.text, .font_size = 11.5f}),
                         }),
                         .on_tap = [this]() { setState([this]() { confirm_perm_delete_ = false; }); },
                     }));
@@ -1324,7 +1343,8 @@ private:
     // ── State Members ──
     std::chrono::steady_clock::time_point last_tick_{};
     double anim_time_ = 0.0;
-    SlotId key_slot_  = 0;
+    SlotId key_slot_    = 0;
+    SlotId locale_slot_ = 0;
     size_t frame_cb_  = 0;
     float  last_win_w_ = 1140.0f;
 

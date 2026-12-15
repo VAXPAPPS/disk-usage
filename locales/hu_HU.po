@@ -1,0 +1,105 @@
+# VAXP Disk Usage Analyzer — hu_HU Translation
+msgid ""
+msgstr ""
+"Project-Id-Version: disk-usage 0.1.0\n"
+"Language: hu_HU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Disk Usage Analyzer"
+msgstr "Lemezhasználat-elemző"
+
+msgid "Disk Usage"
+msgstr "Lemezhasználat"
+
+msgid "Parent Folder (Backspace)"
+msgstr "Szülőmappa (Backspace)"
+
+msgid "Apparent"
+msgstr "Látszólagos"
+
+msgid "Allocated"
+msgstr "Lefoglalt"
+
+msgid "Toggle Allocated vs Apparent Size"
+msgstr "Váltás a lefoglalt és a látszólagos méret között"
+
+msgid "Rescan (Ctrl+R)"
+msgstr "Újraolvasás (Ctrl+R)"
+
+msgid "Scan Folder"
+msgstr "Mappa vizsgálata"
+
+msgid "Choose Folder to Analyze (Ctrl+O)"
+msgstr "Mappa kiválasztása elemzéshez (Ctrl+O)"
+
+msgid "files"
+msgstr "fájl"
+
+msgid "Scanning..."
+msgstr "Vizsgálat..."
+
+msgid "items"
+msgstr "elem"
+
+msgid "Select folder"
+msgstr "Válasszon mappát"
+
+msgid "CONTENTS (DOUBLE-CLICK TO OPEN)"
+msgstr "TARTALOM (DUPLA KATTINTÁS A MEGNYITÁSHOZ)"
+
+msgid "Size"
+msgstr "Méret"
+
+msgid "Files"
+msgstr "Fájlok"
+
+msgid "Name"
+msgstr "Név"
+
+msgid "Inspect"
+msgstr "Vizsgálat"
+
+msgid "Show in Files"
+msgstr "Megjelenítés a Fájlokban"
+
+msgid "Confirm Delete"
+msgstr "Törlés megerősítése"
+
+msgid "Cancel"
+msgstr "Mégse"
+
+msgid "_File"
+msgstr "_Fájl"
+
+msgid "_Scan Folder..."
+msgstr "_Mappa vizsgálata..."
+
+msgid "_Rescan"
+msgstr "_Újraolvasás"
+
+msgid "_Quit"
+msgstr "_Kilépés"
+
+msgid "_View"
+msgstr "_Nézet"
+
+msgid "Show _Sidebar"
+msgstr "_Oldalsáv megjelenítése"
+
+msgid "Show _Apparent Size"
+msgstr "_Látszólagos méret megjelenítése"
+
+msgid "Theme: System"
+msgstr "Téma: Rendszer"
+
+msgid "Theme: Light"
+msgstr "Téma: Világos"
+
+msgid "Theme: Dark"
+msgstr "Téma: Sötét"
+
+msgid "Theme: Live"
+msgstr "Téma: Élő"
+

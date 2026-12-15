@@ -1,0 +1,105 @@
+# VAXP Disk Usage Analyzer — sk_SK Translation
+msgid ""
+msgstr ""
+"Project-Id-Version: disk-usage 0.1.0\n"
+"Language: sk_SK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Disk Usage Analyzer"
+msgstr "Analyzátor využitia disku"
+
+msgid "Disk Usage"
+msgstr "Využitie disku"
+
+msgid "Parent Folder (Backspace)"
+msgstr "Nadradený priečinok (Backspace)"
+
+msgid "Apparent"
+msgstr "Zdanlivá"
+
+msgid "Allocated"
+msgstr "Alokovaná"
+
+msgid "Toggle Allocated vs Apparent Size"
+msgstr "Prepnúť alokovanú a zdanlivú veľkosť"
+
+msgid "Rescan (Ctrl+R)"
+msgstr "Znova prehľadať (Ctrl+R)"
+
+msgid "Scan Folder"
+msgstr "Prehľadať priečinok"
+
+msgid "Choose Folder to Analyze (Ctrl+O)"
+msgstr "Vybrať priečinok na analýzu (Ctrl+O)"
+
+msgid "files"
+msgstr "súborov"
+
+msgid "Scanning..."
+msgstr "Prehľadávanie..."
+
+msgid "items"
+msgstr "položiek"
+
+msgid "Select folder"
+msgstr "Vyberte priečinok"
+
+msgid "CONTENTS (DOUBLE-CLICK TO OPEN)"
+msgstr "OBSAH (DVOJITÝM KLIKNUTÍM OTVORÍTE)"
+
+msgid "Size"
+msgstr "Veľkosť"
+
+msgid "Files"
+msgstr "Súbory"
+
+msgid "Name"
+msgstr "Názov"
+
+msgid "Inspect"
+msgstr "Preskúmať"
+
+msgid "Show in Files"
+msgstr "Zobraziť v Súboroch"
+
+msgid "Confirm Delete"
+msgstr "Potvrdiť zmazanie"
+
+msgid "Cancel"
+msgstr "Zrušiť"
+
+msgid "_File"
+msgstr "_Súbor"
+
+msgid "_Scan Folder..."
+msgstr "_Prehľadať priečinok..."
+
+msgid "_Rescan"
+msgstr "_Znova prehľadať"
+
+msgid "_Quit"
+msgstr "_Ukončiť"
+
+msgid "_View"
+msgstr "_Zobraziť"
+
+msgid "Show _Sidebar"
+msgstr "Zobraziť _bočný panel"
+
+msgid "Show _Apparent Size"
+msgstr "Zobraziť _zdanlivú veľkosť"
+
+msgid "Theme: System"
+msgstr "Motív: Systémový"
+
+msgid "Theme: Light"
+msgstr "Motív: Svetlý"
+
+msgid "Theme: Dark"
+msgstr "Motív: Tmavý"
+
+msgid "Theme: Live"
+msgstr "Motív: Živý"
+

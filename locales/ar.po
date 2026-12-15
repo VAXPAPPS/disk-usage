@@ -1,0 +1,112 @@
+# VAXP Disk Usage Analyzer — Arabic Translation (ar)
+msgid ""
+msgstr ""
+"Project-Id-Version: disk-usage 0.1.0\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+
+# Application & Window
+msgid "Disk Usage Analyzer"
+msgstr "محلل استخدام القرص"
+
+msgid "Disk Usage"
+msgstr "استخدام القرص"
+
+# Header & Controls
+msgid "Parent Folder (Backspace)"
+msgstr "المجلد الأب (Backspace)"
+
+msgid "Apparent"
+msgstr "الظاهري"
+
+msgid "Allocated"
+msgstr "المخصص"
+
+msgid "Toggle Allocated vs Apparent Size"
+msgstr "تبديل الحجم المخصص مقابل الظاهري"
+
+msgid "Rescan (Ctrl+R)"
+msgstr "إعادة الفحص (Ctrl+R)"
+
+msgid "Scan Folder"
+msgstr "فحص مجلد"
+
+msgid "Choose Folder to Analyze (Ctrl+O)"
+msgstr "اختر مجلدًا للتحليل (Ctrl+O)"
+
+# Canvas & Status
+msgid "files"
+msgstr "ملفات"
+
+msgid "Scanning..."
+msgstr "جارٍ الفحص..."
+
+msgid "items"
+msgstr "عناصر"
+
+msgid "Select folder"
+msgstr "اختر مجلدًا"
+
+# Contents & Sorting
+msgid "CONTENTS (DOUBLE-CLICK TO OPEN)"
+msgstr "المحتويات (انقر مرتين للفتح)"
+
+msgid "Size"
+msgstr "الحجم"
+
+msgid "Files"
+msgstr "الملفات"
+
+msgid "Name"
+msgstr "الاسم"
+
+# Actions
+msgid "Inspect"
+msgstr "فحص"
+
+msgid "Show in Files"
+msgstr "إظهار في الملفات"
+
+msgid "Confirm Delete"
+msgstr "تأكيد الحذف"
+
+msgid "Cancel"
+msgstr "إلغاء"
+
+# Global Menu
+msgid "_File"
+msgstr "_ملف"
+
+msgid "_Scan Folder..."
+msgstr "_فحص مجلد..."
+
+msgid "_Rescan"
+msgstr "_إعادة الفحص"
+
+msgid "_Quit"
+msgstr "_خروج"
+
+msgid "_View"
+msgstr "_عرض"
+
+msgid "Show _Sidebar"
+msgstr "إظهار ال_شريط الجانبي"
+
+msgid "Show _Apparent Size"
+msgstr "إظهار الحجم ال_ظاهري"
+
+msgid "Theme: System"
+msgstr "السمة: النظام"
+
+msgid "Theme: Light"
+msgstr "السمة: فاتح"
+
+msgid "Theme: Dark"
+msgstr "السمة: داكن"
+
+msgid "Theme: Live"
+msgstr "السمة: حي"
+

@@ -1,0 +1,105 @@
+# VAXP Disk Usage Analyzer — hi_IN Translation
+msgid ""
+msgstr ""
+"Project-Id-Version: disk-usage 0.1.0\n"
+"Language: hi_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Disk Usage Analyzer"
+msgstr "डिस्क उपयोग विश्लेषक"
+
+msgid "Disk Usage"
+msgstr "डिस्क उपयोग"
+
+msgid "Parent Folder (Backspace)"
+msgstr "मूल फ़ोल्डर (Backspace)"
+
+msgid "Apparent"
+msgstr "आभासी"
+
+msgid "Allocated"
+msgstr "आवंटित"
+
+msgid "Toggle Allocated vs Apparent Size"
+msgstr "आवंटित बनाम आभासी आकार बदलें"
+
+msgid "Rescan (Ctrl+R)"
+msgstr "पुनः स्कैन करें (Ctrl+R)"
+
+msgid "Scan Folder"
+msgstr "फ़ोल्डर स्कैन करें"
+
+msgid "Choose Folder to Analyze (Ctrl+O)"
+msgstr "विश्लेषण के लिए फ़ोल्डर चुनें (Ctrl+O)"
+
+msgid "files"
+msgstr "फ़ाइलें"
+
+msgid "Scanning..."
+msgstr "स्कैन हो रहा है..."
+
+msgid "items"
+msgstr "आइटम"
+
+msgid "Select folder"
+msgstr "फ़ोल्डर चुनें"
+
+msgid "CONTENTS (DOUBLE-CLICK TO OPEN)"
+msgstr "सामग्री (खोलने के लिए डबल-क्लिक करें)"
+
+msgid "Size"
+msgstr "आकार"
+
+msgid "Files"
+msgstr "फ़ाइलें"
+
+msgid "Name"
+msgstr "नाम"
+
+msgid "Inspect"
+msgstr "निरीक्षण करें"
+
+msgid "Show in Files"
+msgstr "फ़ाइलों में दिखाएं"
+
+msgid "Confirm Delete"
+msgstr "हटाने की पुष्टि करें"
+
+msgid "Cancel"
+msgstr "रद्द करें"
+
+msgid "_File"
+msgstr "_फ़ाइल"
+
+msgid "_Scan Folder..."
+msgstr "_फ़ोल्डर स्कैन करें..."
+
+msgid "_Rescan"
+msgstr "_पुनः स्कैन करें"
+
+msgid "_Quit"
+msgstr "_बाहर निकलें"
+
+msgid "_View"
+msgstr "_देखें"
+
+msgid "Show _Sidebar"
+msgstr "_साइडबार दिखाएं"
+
+msgid "Show _Apparent Size"
+msgstr "_आभासी आकार दिखाएं"
+
+msgid "Theme: System"
+msgstr "थीम: सिस्टम"
+
+msgid "Theme: Light"
+msgstr "थीम: लाइट"
+
+msgid "Theme: Dark"
+msgstr "थीम: डार्क"
+
+msgid "Theme: Live"
+msgstr "थीम: लाइव"
+

@@ -1,0 +1,105 @@
+# VAXP Disk Usage Analyzer — fr_FR Translation
+msgid ""
+msgstr ""
+"Project-Id-Version: disk-usage 0.1.0\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Disk Usage Analyzer"
+msgstr "Analyseur d'utilisation du disque"
+
+msgid "Disk Usage"
+msgstr "Utilisation du disque"
+
+msgid "Parent Folder (Backspace)"
+msgstr "Dossier parent (Retour arrière)"
+
+msgid "Apparent"
+msgstr "Apparente"
+
+msgid "Allocated"
+msgstr "Allouée"
+
+msgid "Toggle Allocated vs Apparent Size"
+msgstr "Basculer entre la taille allouée et apparente"
+
+msgid "Rescan (Ctrl+R)"
+msgstr "Analyser à nouveau (Ctrl+R)"
+
+msgid "Scan Folder"
+msgstr "Analyser un dossier"
+
+msgid "Choose Folder to Analyze (Ctrl+O)"
+msgstr "Choisir un dossier à analyser (Ctrl+O)"
+
+msgid "files"
+msgstr "fichiers"
+
+msgid "Scanning..."
+msgstr "Analyse en cours..."
+
+msgid "items"
+msgstr "éléments"
+
+msgid "Select folder"
+msgstr "Sélectionner un dossier"
+
+msgid "CONTENTS (DOUBLE-CLICK TO OPEN)"
+msgstr "CONTENU (DOUBLE-CLIQUEZ POUR OUVRIR)"
+
+msgid "Size"
+msgstr "Taille"
+
+msgid "Files"
+msgstr "Fichiers"
+
+msgid "Name"
+msgstr "Nom"
+
+msgid "Inspect"
+msgstr "Inspecter"
+
+msgid "Show in Files"
+msgstr "Afficher dans Fichiers"
+
+msgid "Confirm Delete"
+msgstr "Confirmer la suppression"
+
+msgid "Cancel"
+msgstr "Annuler"
+
+msgid "_File"
+msgstr "_Fichier"
+
+msgid "_Scan Folder..."
+msgstr "_Analyser un dossier..."
+
+msgid "_Rescan"
+msgstr "_Analyser à nouveau"
+
+msgid "_Quit"
+msgstr "_Quitter"
+
+msgid "_View"
+msgstr "_Affichage"
+
+msgid "Show _Sidebar"
+msgstr "Afficher la _barre latérale"
+
+msgid "Show _Apparent Size"
+msgstr "Afficher la taille _apparente"
+
+msgid "Theme: System"
+msgstr "Thème : Système"
+
+msgid "Theme: Light"
+msgstr "Thème : Clair"
+
+msgid "Theme: Dark"
+msgstr "Thème : Sombre"
+
+msgid "Theme: Live"
+msgstr "Thème : Dynamique"
+

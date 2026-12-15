@@ -1,0 +1,105 @@
+# VAXP Disk Usage Analyzer — ms_MY Translation
+msgid ""
+msgstr ""
+"Project-Id-Version: disk-usage 0.1.0\n"
+"Language: ms_MY\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Disk Usage Analyzer"
+msgstr "Penganalisis Penggunaan Cakera"
+
+msgid "Disk Usage"
+msgstr "Penggunaan Cakera"
+
+msgid "Parent Folder (Backspace)"
+msgstr "Folder Induk (Backspace)"
+
+msgid "Apparent"
+msgstr "Kelihatan"
+
+msgid "Allocated"
+msgstr "Diperuntukkan"
+
+msgid "Toggle Allocated vs Apparent Size"
+msgstr "Tukar Saiz Diperuntukkan vs Kelihatan"
+
+msgid "Rescan (Ctrl+R)"
+msgstr "Imbas Semula (Ctrl+R)"
+
+msgid "Scan Folder"
+msgstr "Imbas Folder"
+
+msgid "Choose Folder to Analyze (Ctrl+O)"
+msgstr "Pilih Folder untuk Dianalisis (Ctrl+O)"
+
+msgid "files"
+msgstr "fail"
+
+msgid "Scanning..."
+msgstr "Mengimbas..."
+
+msgid "items"
+msgstr "item"
+
+msgid "Select folder"
+msgstr "Pilih folder"
+
+msgid "CONTENTS (DOUBLE-CLICK TO OPEN)"
+msgstr "KANDUNGAN (DWIKLIK UNTUK BUKA)"
+
+msgid "Size"
+msgstr "Saiz"
+
+msgid "Files"
+msgstr "Fail"
+
+msgid "Name"
+msgstr "Nama"
+
+msgid "Inspect"
+msgstr "Periksa"
+
+msgid "Show in Files"
+msgstr "Tunjukkan dalam Fail"
+
+msgid "Confirm Delete"
+msgstr "Sahkan Pemadaman"
+
+msgid "Cancel"
+msgstr "Batal"
+
+msgid "_File"
+msgstr "_Fail"
+
+msgid "_Scan Folder..."
+msgstr "_Imbas Folder..."
+
+msgid "_Rescan"
+msgstr "_Imbas Semula"
+
+msgid "_Quit"
+msgstr "_Keluar"
+
+msgid "_View"
+msgstr "_Paparan"
+
+msgid "Show _Sidebar"
+msgstr "Tunjukkan _Bar Sisi"
+
+msgid "Show _Apparent Size"
+msgstr "Tunjukkan Saiz _Kelihatan"
+
+msgid "Theme: System"
+msgstr "Tema: Sistem"
+
+msgid "Theme: Light"
+msgstr "Tema: Cerah"
+
+msgid "Theme: Dark"
+msgstr "Tema: Gelap"
+
+msgid "Theme: Live"
+msgstr "Tema: Langsung"
+

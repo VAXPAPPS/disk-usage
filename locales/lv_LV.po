@@ -1,0 +1,105 @@
+# VAXP Disk Usage Analyzer — lv_LV Translation
+msgid ""
+msgstr ""
+"Project-Id-Version: disk-usage 0.1.0\n"
+"Language: lv_LV\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Disk Usage Analyzer"
+msgstr "Diska lietojuma analizators"
+
+msgid "Disk Usage"
+msgstr "Diska lietojums"
+
+msgid "Parent Folder (Backspace)"
+msgstr "Vecākmape (Backspace)"
+
+msgid "Apparent"
+msgstr "Šķietamais"
+
+msgid "Allocated"
+msgstr "Piešķirtais"
+
+msgid "Toggle Allocated vs Apparent Size"
+msgstr "Pārslēgt piešķirto un šķietamo izmēru"
+
+msgid "Rescan (Ctrl+R)"
+msgstr "Skenēt vēlreiz (Ctrl+R)"
+
+msgid "Scan Folder"
+msgstr "Skenēt mapi"
+
+msgid "Choose Folder to Analyze (Ctrl+O)"
+msgstr "Izvēlieties mapi analīzei (Ctrl+O)"
+
+msgid "files"
+msgstr "faili"
+
+msgid "Scanning..."
+msgstr "Skenē..."
+
+msgid "items"
+msgstr "vienumi"
+
+msgid "Select folder"
+msgstr "Izvēlieties mapi"
+
+msgid "CONTENTS (DOUBLE-CLICK TO OPEN)"
+msgstr "SATURS (DUBULTKLIKŠĶIS, LAI ATVĒRTU)"
+
+msgid "Size"
+msgstr "Izmērs"
+
+msgid "Files"
+msgstr "Faili"
+
+msgid "Name"
+msgstr "Nosaukums"
+
+msgid "Inspect"
+msgstr "Pārbaudīt"
+
+msgid "Show in Files"
+msgstr "Rādīt failos"
+
+msgid "Confirm Delete"
+msgstr "Apstiprināt dzēšanu"
+
+msgid "Cancel"
+msgstr "Atcelt"
+
+msgid "_File"
+msgstr "_Fails"
+
+msgid "_Scan Folder..."
+msgstr "_Skenēt mapi..."
+
+msgid "_Rescan"
+msgstr "_Skenēt vēlreiz"
+
+msgid "_Quit"
+msgstr "_Iziet"
+
+msgid "_View"
+msgstr "_Skats"
+
+msgid "Show _Sidebar"
+msgstr "Rādīt _sānjoslu"
+
+msgid "Show _Apparent Size"
+msgstr "Rādīt _šķietamo izmēru"
+
+msgid "Theme: System"
+msgstr "Motīvs: Sistēmas"
+
+msgid "Theme: Light"
+msgstr "Motīvs: Gaišs"
+
+msgid "Theme: Dark"
+msgstr "Motīvs: Tumšs"
+
+msgid "Theme: Live"
+msgstr "Motīvs: Dzīvs"
+

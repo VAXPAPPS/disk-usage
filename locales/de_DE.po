@@ -1,0 +1,105 @@
+# VAXP Disk Usage Analyzer — de_DE Translation
+msgid ""
+msgstr ""
+"Project-Id-Version: disk-usage 0.1.0\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Disk Usage Analyzer"
+msgstr "Speicherplatzanalyse"
+
+msgid "Disk Usage"
+msgstr "Speicherplatz"
+
+msgid "Parent Folder (Backspace)"
+msgstr "Übergeordneter Ordner (Rücktaste)"
+
+msgid "Apparent"
+msgstr "Scheinbar"
+
+msgid "Allocated"
+msgstr "Belegt"
+
+msgid "Toggle Allocated vs Apparent Size"
+msgstr "Zwischen belegter und scheinbarer Größe wechseln"
+
+msgid "Rescan (Ctrl+R)"
+msgstr "Erneut scannen (Strg+R)"
+
+msgid "Scan Folder"
+msgstr "Ordner scannen"
+
+msgid "Choose Folder to Analyze (Ctrl+O)"
+msgstr "Ordner zur Analyse auswählen (Strg+O)"
+
+msgid "files"
+msgstr "Dateien"
+
+msgid "Scanning..."
+msgstr "Wird gescannt..."
+
+msgid "items"
+msgstr "Einträge"
+
+msgid "Select folder"
+msgstr "Ordner auswählen"
+
+msgid "CONTENTS (DOUBLE-CLICK TO OPEN)"
+msgstr "INHALT (DOPPELKLICK ZUM ÖFFNEN)"
+
+msgid "Size"
+msgstr "Größe"
+
+msgid "Files"
+msgstr "Dateien"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "Inspect"
+msgstr "Untersuchen"
+
+msgid "Show in Files"
+msgstr "In Dateien anzeigen"
+
+msgid "Confirm Delete"
+msgstr "Löschen bestätigen"
+
+msgid "Cancel"
+msgstr "Abbrechen"
+
+msgid "_File"
+msgstr "_Datei"
+
+msgid "_Scan Folder..."
+msgstr "_Ordner scannen..."
+
+msgid "_Rescan"
+msgstr "_Erneut scannen"
+
+msgid "_Quit"
+msgstr "_Beenden"
+
+msgid "_View"
+msgstr "_Ansicht"
+
+msgid "Show _Sidebar"
+msgstr "_Seitenleiste anzeigen"
+
+msgid "Show _Apparent Size"
+msgstr "_Scheinbare Größe anzeigen"
+
+msgid "Theme: System"
+msgstr "Design: System"
+
+msgid "Theme: Light"
+msgstr "Design: Hell"
+
+msgid "Theme: Dark"
+msgstr "Design: Dunkel"
+
+msgid "Theme: Live"
+msgstr "Design: Live"
+

@@ -1,0 +1,105 @@
+# VAXP Disk Usage Analyzer — hr_HR Translation
+msgid ""
+msgstr ""
+"Project-Id-Version: disk-usage 0.1.0\n"
+"Language: hr_HR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Disk Usage Analyzer"
+msgstr "Analizator zauzeća diska"
+
+msgid "Disk Usage"
+msgstr "Zauzeće diska"
+
+msgid "Parent Folder (Backspace)"
+msgstr "Nadređena mapa (Backspace)"
+
+msgid "Apparent"
+msgstr "Prividna"
+
+msgid "Allocated"
+msgstr "Dodijeljena"
+
+msgid "Toggle Allocated vs Apparent Size"
+msgstr "Prebaci između dodijeljene i prividne veličine"
+
+msgid "Rescan (Ctrl+R)"
+msgstr "Ponovno skeniraj (Ctrl+R)"
+
+msgid "Scan Folder"
+msgstr "Skeniraj mapu"
+
+msgid "Choose Folder to Analyze (Ctrl+O)"
+msgstr "Odaberi mapu za analizu (Ctrl+O)"
+
+msgid "files"
+msgstr "datoteka"
+
+msgid "Scanning..."
+msgstr "Skeniranje..."
+
+msgid "items"
+msgstr "stavki"
+
+msgid "Select folder"
+msgstr "Odaberite mapu"
+
+msgid "CONTENTS (DOUBLE-CLICK TO OPEN)"
+msgstr "SADRŽAJ (DVOSTRUKI KLIK ZA OTVARANJE)"
+
+msgid "Size"
+msgstr "Veličina"
+
+msgid "Files"
+msgstr "Datoteke"
+
+msgid "Name"
+msgstr "Naziv"
+
+msgid "Inspect"
+msgstr "Pregledaj"
+
+msgid "Show in Files"
+msgstr "Prikaži u Datotekama"
+
+msgid "Confirm Delete"
+msgstr "Potvrdi brisanje"
+
+msgid "Cancel"
+msgstr "Odustani"
+
+msgid "_File"
+msgstr "_Datoteka"
+
+msgid "_Scan Folder..."
+msgstr "_Skeniraj mapu..."
+
+msgid "_Rescan"
+msgstr "_Ponovno skeniraj"
+
+msgid "_Quit"
+msgstr "_Izlaz"
+
+msgid "_View"
+msgstr "_Prikaz"
+
+msgid "Show _Sidebar"
+msgstr "Prikaži _bočnu traku"
+
+msgid "Show _Apparent Size"
+msgstr "Prikaži _prividnu veličinu"
+
+msgid "Theme: System"
+msgstr "Tema: Sustav"
+
+msgid "Theme: Light"
+msgstr "Tema: Svijetla"
+
+msgid "Theme: Dark"
+msgstr "Tema: Tamna"
+
+msgid "Theme: Live"
+msgstr "Tema: Uživo"
+

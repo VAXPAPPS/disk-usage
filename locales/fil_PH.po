@@ -1,0 +1,105 @@
+# VAXP Disk Usage Analyzer — fil_PH Translation
+msgid ""
+msgstr ""
+"Project-Id-Version: disk-usage 0.1.0\n"
+"Language: fil_PH\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Disk Usage Analyzer"
+msgstr "Tagasuri ng Paggamit ng Disk"
+
+msgid "Disk Usage"
+msgstr "Paggamit ng Disk"
+
+msgid "Parent Folder (Backspace)"
+msgstr "Magulang na Folder (Backspace)"
+
+msgid "Apparent"
+msgstr "Nakitang Laki"
+
+msgid "Allocated"
+msgstr "Nakalaang Laki"
+
+msgid "Toggle Allocated vs Apparent Size"
+msgstr "I-toggle ang Nakalaan vs Nakitang Laki"
+
+msgid "Rescan (Ctrl+R)"
+msgstr "I-rescan (Ctrl+R)"
+
+msgid "Scan Folder"
+msgstr "I-scan ang Folder"
+
+msgid "Choose Folder to Analyze (Ctrl+O)"
+msgstr "Pumili ng Folder na Susuriin (Ctrl+O)"
+
+msgid "files"
+msgstr "mga file"
+
+msgid "Scanning..."
+msgstr "Nag-i-scan..."
+
+msgid "items"
+msgstr "mga item"
+
+msgid "Select folder"
+msgstr "Pumili ng folder"
+
+msgid "CONTENTS (DOUBLE-CLICK TO OPEN)"
+msgstr "MGA NILALAMAN (I-DOUBLE CLICK UPANG BUKSAN)"
+
+msgid "Size"
+msgstr "Laki"
+
+msgid "Files"
+msgstr "Mga File"
+
+msgid "Name"
+msgstr "Pangalan"
+
+msgid "Inspect"
+msgstr "Suriin"
+
+msgid "Show in Files"
+msgstr "Ipakita sa Mga File"
+
+msgid "Confirm Delete"
+msgstr "Kumpirmahin ang Pagtanggal"
+
+msgid "Cancel"
+msgstr "Kanselahin"
+
+msgid "_File"
+msgstr "_File"
+
+msgid "_Scan Folder..."
+msgstr "_I-scan ang Folder..."
+
+msgid "_Rescan"
+msgstr "_I-rescan"
+
+msgid "_Quit"
+msgstr "_Isara"
+
+msgid "_View"
+msgstr "_Tingnan"
+
+msgid "Show _Sidebar"
+msgstr "Ipakita ang _Sidebar"
+
+msgid "Show _Apparent Size"
+msgstr "Ipakita ang _Nakitang Laki"
+
+msgid "Theme: System"
+msgstr "Tema: Sistema"
+
+msgid "Theme: Light"
+msgstr "Tema: Maliwanag"
+
+msgid "Theme: Dark"
+msgstr "Tema: Madilim"
+
+msgid "Theme: Live"
+msgstr "Tema: Live"
+

@@ -1,0 +1,105 @@
+# VAXP Disk Usage Analyzer — id_ID Translation
+msgid ""
+msgstr ""
+"Project-Id-Version: disk-usage 0.1.0\n"
+"Language: id_ID\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Disk Usage Analyzer"
+msgstr "Penganalisis Penggunaan Disk"
+
+msgid "Disk Usage"
+msgstr "Penggunaan Disk"
+
+msgid "Parent Folder (Backspace)"
+msgstr "Folder Induk (Backspace)"
+
+msgid "Apparent"
+msgstr "Tampak"
+
+msgid "Allocated"
+msgstr "Dialokasikan"
+
+msgid "Toggle Allocated vs Apparent Size"
+msgstr "Ubah Ukuran Dialokasikan vs Tampak"
+
+msgid "Rescan (Ctrl+R)"
+msgstr "Pindai Ulang (Ctrl+R)"
+
+msgid "Scan Folder"
+msgstr "Pindai Folder"
+
+msgid "Choose Folder to Analyze (Ctrl+O)"
+msgstr "Pilih Folder untuk Dianalisis (Ctrl+O)"
+
+msgid "files"
+msgstr "berkas"
+
+msgid "Scanning..."
+msgstr "Memindai..."
+
+msgid "items"
+msgstr "item"
+
+msgid "Select folder"
+msgstr "Pilih folder"
+
+msgid "CONTENTS (DOUBLE-CLICK TO OPEN)"
+msgstr "ISI (KLIK GANDA UNTUK MEMBUKA)"
+
+msgid "Size"
+msgstr "Ukuran"
+
+msgid "Files"
+msgstr "Berkas"
+
+msgid "Name"
+msgstr "Nama"
+
+msgid "Inspect"
+msgstr "Periksa"
+
+msgid "Show in Files"
+msgstr "Tampilkan di Berkas"
+
+msgid "Confirm Delete"
+msgstr "Konfirmasi Hapus"
+
+msgid "Cancel"
+msgstr "Batal"
+
+msgid "_File"
+msgstr "_Berkas"
+
+msgid "_Scan Folder..."
+msgstr "_Pindai Folder..."
+
+msgid "_Rescan"
+msgstr "_Pindai Ulang"
+
+msgid "_Quit"
+msgstr "_Keluar"
+
+msgid "_View"
+msgstr "_Tampilan"
+
+msgid "Show _Sidebar"
+msgstr "Tampilkan _Bilah Sisi"
+
+msgid "Show _Apparent Size"
+msgstr "Tampilkan Ukuran _Tampak"
+
+msgid "Theme: System"
+msgstr "Tema: Sistem"
+
+msgid "Theme: Light"
+msgstr "Tema: Terang"
+
+msgid "Theme: Dark"
+msgstr "Tema: Gelap"
+
+msgid "Theme: Live"
+msgstr "Tema: Langsung"
+

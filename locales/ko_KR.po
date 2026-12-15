@@ -1,0 +1,105 @@
+# VAXP Disk Usage Analyzer — ko_KR Translation
+msgid ""
+msgstr ""
+"Project-Id-Version: disk-usage 0.1.0\n"
+"Language: ko_KR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Disk Usage Analyzer"
+msgstr "디스크 사용량 분석기"
+
+msgid "Disk Usage"
+msgstr "디스크 사용량"
+
+msgid "Parent Folder (Backspace)"
+msgstr "상위 폴더 (Backspace)"
+
+msgid "Apparent"
+msgstr "표시 크기"
+
+msgid "Allocated"
+msgstr "할당 크기"
+
+msgid "Toggle Allocated vs Apparent Size"
+msgstr "할당 크기와 표시 크기 전환"
+
+msgid "Rescan (Ctrl+R)"
+msgstr "다시 스캔 (Ctrl+R)"
+
+msgid "Scan Folder"
+msgstr "폴더 스캔"
+
+msgid "Choose Folder to Analyze (Ctrl+O)"
+msgstr "분석할 폴더 선택 (Ctrl+O)"
+
+msgid "files"
+msgstr "개 파일"
+
+msgid "Scanning..."
+msgstr "스캔 중..."
+
+msgid "items"
+msgstr "개 항목"
+
+msgid "Select folder"
+msgstr "폴더 선택"
+
+msgid "CONTENTS (DOUBLE-CLICK TO OPEN)"
+msgstr "내용 (두 번 클릭하여 열기)"
+
+msgid "Size"
+msgstr "크기"
+
+msgid "Files"
+msgstr "파일"
+
+msgid "Name"
+msgstr "이름"
+
+msgid "Inspect"
+msgstr "자세히"
+
+msgid "Show in Files"
+msgstr "파일에서 보기"
+
+msgid "Confirm Delete"
+msgstr "삭제 확인"
+
+msgid "Cancel"
+msgstr "취소"
+
+msgid "_File"
+msgstr "파일(_F)"
+
+msgid "_Scan Folder..."
+msgstr "폴더 스캔(_S)..."
+
+msgid "_Rescan"
+msgstr "다시 스캔(_R)"
+
+msgid "_Quit"
+msgstr "종료(_Q)"
+
+msgid "_View"
+msgstr "보기(_V)"
+
+msgid "Show _Sidebar"
+msgstr "사이드바 표시(_S)"
+
+msgid "Show _Apparent Size"
+msgstr "표시 크기 보기(_A)"
+
+msgid "Theme: System"
+msgstr "테마: 시스템"
+
+msgid "Theme: Light"
+msgstr "테마: 라이트"
+
+msgid "Theme: Dark"
+msgstr "테마: 다크"
+
+msgid "Theme: Live"
+msgstr "테마: 라이브"
+

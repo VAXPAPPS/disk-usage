@@ -1,0 +1,105 @@
+# VAXP Disk Usage Analyzer — fa_IR Translation
+msgid ""
+msgstr ""
+"Project-Id-Version: disk-usage 0.1.0\n"
+"Language: fa_IR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Disk Usage Analyzer"
+msgstr "تحلیلگر فضای دیسک"
+
+msgid "Disk Usage"
+msgstr "فضای دیسک"
+
+msgid "Parent Folder (Backspace)"
+msgstr "پوشه والد (Backspace)"
+
+msgid "Apparent"
+msgstr "ظاهری"
+
+msgid "Allocated"
+msgstr "تخصیص‌یافته"
+
+msgid "Toggle Allocated vs Apparent Size"
+msgstr "تغییر بین اندازه تخصیص‌یافته و ظاهری"
+
+msgid "Rescan (Ctrl+R)"
+msgstr "اسکن مجدد (Ctrl+R)"
+
+msgid "Scan Folder"
+msgstr "اسکن پوشه"
+
+msgid "Choose Folder to Analyze (Ctrl+O)"
+msgstr "انتخاب پوشه برای تحلیل (Ctrl+O)"
+
+msgid "files"
+msgstr "پرونده"
+
+msgid "Scanning..."
+msgstr "در حال اسکن..."
+
+msgid "items"
+msgstr "مورد"
+
+msgid "Select folder"
+msgstr "انتخاب پوشه"
+
+msgid "CONTENTS (DOUBLE-CLICK TO OPEN)"
+msgstr "محتویات (برای باز کردن دوبار کلیک کنید)"
+
+msgid "Size"
+msgstr "اندازه"
+
+msgid "Files"
+msgstr "پرونده‌ها"
+
+msgid "Name"
+msgstr "نام"
+
+msgid "Inspect"
+msgstr "بررسی"
+
+msgid "Show in Files"
+msgstr "نمایش در پرونده‌ها"
+
+msgid "Confirm Delete"
+msgstr "تأیید حذف"
+
+msgid "Cancel"
+msgstr "لغو"
+
+msgid "_File"
+msgstr "_پرونده"
+
+msgid "_Scan Folder..."
+msgstr "_اسکن پوشه..."
+
+msgid "_Rescan"
+msgstr "_اسکن مجدد"
+
+msgid "_Quit"
+msgstr "_خروج"
+
+msgid "_View"
+msgstr "_نما"
+
+msgid "Show _Sidebar"
+msgstr "نمایش _نوار کناری"
+
+msgid "Show _Apparent Size"
+msgstr "نمایش اندازه _ظاهری"
+
+msgid "Theme: System"
+msgstr "پوسته: سیستم"
+
+msgid "Theme: Light"
+msgstr "پوسته: روشن"
+
+msgid "Theme: Dark"
+msgstr "پوسته: تیره"
+
+msgid "Theme: Live"
+msgstr "پوسته: زنده"
+

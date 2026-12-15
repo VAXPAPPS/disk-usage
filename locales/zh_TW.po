@@ -1,0 +1,105 @@
+# VAXP Disk Usage Analyzer — zh_TW Translation
+msgid ""
+msgstr ""
+"Project-Id-Version: disk-usage 0.1.0\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Disk Usage Analyzer"
+msgstr "磁碟使用量分析器"
+
+msgid "Disk Usage"
+msgstr "磁碟使用量"
+
+msgid "Parent Folder (Backspace)"
+msgstr "上層資料夾 (Backspace)"
+
+msgid "Apparent"
+msgstr "表觀大小"
+
+msgid "Allocated"
+msgstr "已配置"
+
+msgid "Toggle Allocated vs Apparent Size"
+msgstr "切換已配置大小與表觀大小"
+
+msgid "Rescan (Ctrl+R)"
+msgstr "重新掃描 (Ctrl+R)"
+
+msgid "Scan Folder"
+msgstr "掃描資料夾"
+
+msgid "Choose Folder to Analyze (Ctrl+O)"
+msgstr "選擇要分析的資料夾 (Ctrl+O)"
+
+msgid "files"
+msgstr "個檔案"
+
+msgid "Scanning..."
+msgstr "正在掃描..."
+
+msgid "items"
+msgstr "項目"
+
+msgid "Select folder"
+msgstr "選擇資料夾"
+
+msgid "CONTENTS (DOUBLE-CLICK TO OPEN)"
+msgstr "內容（按兩下開啟）"
+
+msgid "Size"
+msgstr "大小"
+
+msgid "Files"
+msgstr "檔案"
+
+msgid "Name"
+msgstr "名稱"
+
+msgid "Inspect"
+msgstr "檢查"
+
+msgid "Show in Files"
+msgstr "在檔案中顯示"
+
+msgid "Confirm Delete"
+msgstr "確認刪除"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "_File"
+msgstr "檔案(_F)"
+
+msgid "_Scan Folder..."
+msgstr "掃描資料夾(_S)..."
+
+msgid "_Rescan"
+msgstr "重新掃描(_R)"
+
+msgid "_Quit"
+msgstr "結束(_Q)"
+
+msgid "_View"
+msgstr "檢視(_V)"
+
+msgid "Show _Sidebar"
+msgstr "顯示側邊欄(_S)"
+
+msgid "Show _Apparent Size"
+msgstr "顯示表觀大小(_A)"
+
+msgid "Theme: System"
+msgstr "佈景主題：系統"
+
+msgid "Theme: Light"
+msgstr "佈景主題：淺色"
+
+msgid "Theme: Dark"
+msgstr "佈景主題：深色"
+
+msgid "Theme: Live"
+msgstr "佈景主題：動態"
+

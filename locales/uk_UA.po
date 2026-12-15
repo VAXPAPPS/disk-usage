@@ -1,0 +1,105 @@
+# VAXP Disk Usage Analyzer — uk_UA Translation
+msgid ""
+msgstr ""
+"Project-Id-Version: disk-usage 0.1.0\n"
+"Language: uk_UA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Disk Usage Analyzer"
+msgstr "Аналізатор використання диска"
+
+msgid "Disk Usage"
+msgstr "Використання диска"
+
+msgid "Parent Folder (Backspace)"
+msgstr "Батьківська тека (Backspace)"
+
+msgid "Apparent"
+msgstr "Уявний"
+
+msgid "Allocated"
+msgstr "Виділений"
+
+msgid "Toggle Allocated vs Apparent Size"
+msgstr "Перемкнути виділений та уявний розмір"
+
+msgid "Rescan (Ctrl+R)"
+msgstr "Пересканувати (Ctrl+R)"
+
+msgid "Scan Folder"
+msgstr "Сканувати теку"
+
+msgid "Choose Folder to Analyze (Ctrl+O)"
+msgstr "Виберіть теку для аналізу (Ctrl+O)"
+
+msgid "files"
+msgstr "файлів"
+
+msgid "Scanning..."
+msgstr "Сканування..."
+
+msgid "items"
+msgstr "елементів"
+
+msgid "Select folder"
+msgstr "Виберіть теку"
+
+msgid "CONTENTS (DOUBLE-CLICK TO OPEN)"
+msgstr "ВМІСТ (ПОДВІЙНИЙ КЛІК ДЛЯ ВІДКРИТТЯ)"
+
+msgid "Size"
+msgstr "Розмір"
+
+msgid "Files"
+msgstr "Файли"
+
+msgid "Name"
+msgstr "Назва"
+
+msgid "Inspect"
+msgstr "Перевірити"
+
+msgid "Show in Files"
+msgstr "Показати у Файлах"
+
+msgid "Confirm Delete"
+msgstr "Підтвердити видалення"
+
+msgid "Cancel"
+msgstr "Скасувати"
+
+msgid "_File"
+msgstr "_Файл"
+
+msgid "_Scan Folder..."
+msgstr "_Сканувати теку..."
+
+msgid "_Rescan"
+msgstr "_Пересканувати"
+
+msgid "_Quit"
+msgstr "_Вийти"
+
+msgid "_View"
+msgstr "_Вигляд"
+
+msgid "Show _Sidebar"
+msgstr "Показати _бічну панель"
+
+msgid "Show _Apparent Size"
+msgstr "Показати _уявний розмір"
+
+msgid "Theme: System"
+msgstr "Тема: Системна"
+
+msgid "Theme: Light"
+msgstr "Тема: Світла"
+
+msgid "Theme: Dark"
+msgstr "Тема: Темна"
+
+msgid "Theme: Live"
+msgstr "Тема: Жива"
+

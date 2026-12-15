@@ -1,0 +1,105 @@
+# VAXP Disk Usage Analyzer — th_TH Translation
+msgid ""
+msgstr ""
+"Project-Id-Version: disk-usage 0.1.0\n"
+"Language: th_TH\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Disk Usage Analyzer"
+msgstr "ตัววิเคราะห์การใช้ดิสก์"
+
+msgid "Disk Usage"
+msgstr "การใช้ดิสก์"
+
+msgid "Parent Folder (Backspace)"
+msgstr "โฟลเดอร์หลัก (Backspace)"
+
+msgid "Apparent"
+msgstr "ขนาดที่ปรากฏ"
+
+msgid "Allocated"
+msgstr "ขนาดที่จัดสรร"
+
+msgid "Toggle Allocated vs Apparent Size"
+msgstr "สลับระหว่างขนาดที่จัดสรรและขนาดที่ปรากฏ"
+
+msgid "Rescan (Ctrl+R)"
+msgstr "สแกนใหม่ (Ctrl+R)"
+
+msgid "Scan Folder"
+msgstr "สแกนโฟลเดอร์"
+
+msgid "Choose Folder to Analyze (Ctrl+O)"
+msgstr "เลือกโฟลเดอร์ที่จะวิเคราะห์ (Ctrl+O)"
+
+msgid "files"
+msgstr "ไฟล์"
+
+msgid "Scanning..."
+msgstr "กำลังสแกน..."
+
+msgid "items"
+msgstr "รายการ"
+
+msgid "Select folder"
+msgstr "เลือกโฟลเดอร์"
+
+msgid "CONTENTS (DOUBLE-CLICK TO OPEN)"
+msgstr "เนื้อหา (ดับเบิลคลิกเพื่อเปิด)"
+
+msgid "Size"
+msgstr "ขนาด"
+
+msgid "Files"
+msgstr "ไฟล์"
+
+msgid "Name"
+msgstr "ชื่อ"
+
+msgid "Inspect"
+msgstr "ตรวจสอบ"
+
+msgid "Show in Files"
+msgstr "แสดงในไฟล์"
+
+msgid "Confirm Delete"
+msgstr "ยืนยันการลบ"
+
+msgid "Cancel"
+msgstr "ยกเลิก"
+
+msgid "_File"
+msgstr "_ไฟล์"
+
+msgid "_Scan Folder..."
+msgstr "_สแกนโฟลเดอร์..."
+
+msgid "_Rescan"
+msgstr "_สแกนใหม่"
+
+msgid "_Quit"
+msgstr "_ออก"
+
+msgid "_View"
+msgstr "_มุมมอง"
+
+msgid "Show _Sidebar"
+msgstr "แสดง_แถบด้านข้าง"
+
+msgid "Show _Apparent Size"
+msgstr "แสดงขนาดที่_ปรากฏ"
+
+msgid "Theme: System"
+msgstr "ธีม: ระบบ"
+
+msgid "Theme: Light"
+msgstr "ธีม: สว่าง"
+
+msgid "Theme: Dark"
+msgstr "ธีม: มืด"
+
+msgid "Theme: Live"
+msgstr "ธีม: สด"
+

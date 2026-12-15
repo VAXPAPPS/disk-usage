@@ -1,0 +1,105 @@
+# VAXP Disk Usage Analyzer — vi_VN Translation
+msgid ""
+msgstr ""
+"Project-Id-Version: disk-usage 0.1.0\n"
+"Language: vi_VN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Disk Usage Analyzer"
+msgstr "Trình phân tích dung lượng đĩa"
+
+msgid "Disk Usage"
+msgstr "Dung lượng đĩa"
+
+msgid "Parent Folder (Backspace)"
+msgstr "Thư mục cha (Backspace)"
+
+msgid "Apparent"
+msgstr "Biểu kiến"
+
+msgid "Allocated"
+msgstr "Đã cấp phát"
+
+msgid "Toggle Allocated vs Apparent Size"
+msgstr "Chuyển đổi giữa kích thước đã cấp phát và biểu kiến"
+
+msgid "Rescan (Ctrl+R)"
+msgstr "Quét lại (Ctrl+R)"
+
+msgid "Scan Folder"
+msgstr "Quét thư mục"
+
+msgid "Choose Folder to Analyze (Ctrl+O)"
+msgstr "Chọn thư mục để phân tích (Ctrl+O)"
+
+msgid "files"
+msgstr "tệp"
+
+msgid "Scanning..."
+msgstr "Đang quét..."
+
+msgid "items"
+msgstr "mục"
+
+msgid "Select folder"
+msgstr "Chọn thư mục"
+
+msgid "CONTENTS (DOUBLE-CLICK TO OPEN)"
+msgstr "NỘI DUNG (NHẤP ĐÚP ĐỂ MỞ)"
+
+msgid "Size"
+msgstr "Kích thước"
+
+msgid "Files"
+msgstr "Tệp"
+
+msgid "Name"
+msgstr "Tên"
+
+msgid "Inspect"
+msgstr "Kiểm tra"
+
+msgid "Show in Files"
+msgstr "Hiển thị trong Tệp"
+
+msgid "Confirm Delete"
+msgstr "Xác nhận xóa"
+
+msgid "Cancel"
+msgstr "Hủy"
+
+msgid "_File"
+msgstr "_Tệp"
+
+msgid "_Scan Folder..."
+msgstr "_Quét thư mục..."
+
+msgid "_Rescan"
+msgstr "_Quét lại"
+
+msgid "_Quit"
+msgstr "_Thoát"
+
+msgid "_View"
+msgstr "_Xem"
+
+msgid "Show _Sidebar"
+msgstr "Hiện _thanh bên"
+
+msgid "Show _Apparent Size"
+msgstr "Hiện kích thước _biểu kiến"
+
+msgid "Theme: System"
+msgstr "Giao diện: Hệ thống"
+
+msgid "Theme: Light"
+msgstr "Giao diện: Sáng"
+
+msgid "Theme: Dark"
+msgstr "Giao diện: Tối"
+
+msgid "Theme: Live"
+msgstr "Giao diện: Sống động"
+

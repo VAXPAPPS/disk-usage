@@ -1,0 +1,105 @@
+# VAXP Disk Usage Analyzer — sr_RS Translation
+msgid ""
+msgstr ""
+"Project-Id-Version: disk-usage 0.1.0\n"
+"Language: sr_RS\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Disk Usage Analyzer"
+msgstr "Анализатор заузећа диска"
+
+msgid "Disk Usage"
+msgstr "Заузеће диска"
+
+msgid "Parent Folder (Backspace)"
+msgstr "Надређена фасцикла (Backspace)"
+
+msgid "Apparent"
+msgstr "Привидна"
+
+msgid "Allocated"
+msgstr "Додељена"
+
+msgid "Toggle Allocated vs Apparent Size"
+msgstr "Пребаци између додељене и привидне величине"
+
+msgid "Rescan (Ctrl+R)"
+msgstr "Поново скенирај (Ctrl+R)"
+
+msgid "Scan Folder"
+msgstr "Скенирај фасциклу"
+
+msgid "Choose Folder to Analyze (Ctrl+O)"
+msgstr "Изабери фасциклу за анализу (Ctrl+O)"
+
+msgid "files"
+msgstr "датотека"
+
+msgid "Scanning..."
+msgstr "Скенирање..."
+
+msgid "items"
+msgstr "ставки"
+
+msgid "Select folder"
+msgstr "Изаберите фасциклу"
+
+msgid "CONTENTS (DOUBLE-CLICK TO OPEN)"
+msgstr "САДРЖАЈ (ДВОСТРУКИ КЛИК ЗА ОТВАРАЊЕ)"
+
+msgid "Size"
+msgstr "Величина"
+
+msgid "Files"
+msgstr "Датотеке"
+
+msgid "Name"
+msgstr "Назив"
+
+msgid "Inspect"
+msgstr "Прегледај"
+
+msgid "Show in Files"
+msgstr "Прикажи у Датотекама"
+
+msgid "Confirm Delete"
+msgstr "Потврди брисање"
+
+msgid "Cancel"
+msgstr "Откажи"
+
+msgid "_File"
+msgstr "_Датотека"
+
+msgid "_Scan Folder..."
+msgstr "_Скенирај фасциклу..."
+
+msgid "_Rescan"
+msgstr "_Поново скенирај"
+
+msgid "_Quit"
+msgstr "_Изађи"
+
+msgid "_View"
+msgstr "_Приказ"
+
+msgid "Show _Sidebar"
+msgstr "Прикажи _бочну траку"
+
+msgid "Show _Apparent Size"
+msgstr "Прикажи _привидну величину"
+
+msgid "Theme: System"
+msgstr "Тема: Системска"
+
+msgid "Theme: Light"
+msgstr "Тема: Светла"
+
+msgid "Theme: Dark"
+msgstr "Тема: Тамна"
+
+msgid "Theme: Live"
+msgstr "Тема: Уживо"
+

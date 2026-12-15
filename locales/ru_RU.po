@@ -1,0 +1,105 @@
+# VAXP Disk Usage Analyzer — ru_RU Translation
+msgid ""
+msgstr ""
+"Project-Id-Version: disk-usage 0.1.0\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Disk Usage Analyzer"
+msgstr "Анализатор использования диска"
+
+msgid "Disk Usage"
+msgstr "Использование диска"
+
+msgid "Parent Folder (Backspace)"
+msgstr "Родительская папка (Backspace)"
+
+msgid "Apparent"
+msgstr "Кажущийся"
+
+msgid "Allocated"
+msgstr "Выделенный"
+
+msgid "Toggle Allocated vs Apparent Size"
+msgstr "Переключить выделенный и кажущийся размер"
+
+msgid "Rescan (Ctrl+R)"
+msgstr "Повторно сканировать (Ctrl+R)"
+
+msgid "Scan Folder"
+msgstr "Сканировать папку"
+
+msgid "Choose Folder to Analyze (Ctrl+O)"
+msgstr "Выберите папку для анализа (Ctrl+O)"
+
+msgid "files"
+msgstr "файлов"
+
+msgid "Scanning..."
+msgstr "Сканирование..."
+
+msgid "items"
+msgstr "элементов"
+
+msgid "Select folder"
+msgstr "Выберите папку"
+
+msgid "CONTENTS (DOUBLE-CLICK TO OPEN)"
+msgstr "СОДЕРЖИМОЕ (ДВОЙНОЙ ЩЕЛЧОК ДЛЯ ОТКРЫТИЯ)"
+
+msgid "Size"
+msgstr "Размер"
+
+msgid "Files"
+msgstr "Файлы"
+
+msgid "Name"
+msgstr "Имя"
+
+msgid "Inspect"
+msgstr "Проверить"
+
+msgid "Show in Files"
+msgstr "Показать в Файлах"
+
+msgid "Confirm Delete"
+msgstr "Подтвердить удаление"
+
+msgid "Cancel"
+msgstr "Отмена"
+
+msgid "_File"
+msgstr "_Файл"
+
+msgid "_Scan Folder..."
+msgstr "_Сканировать папку..."
+
+msgid "_Rescan"
+msgstr "_Повторно сканировать"
+
+msgid "_Quit"
+msgstr "_Выход"
+
+msgid "_View"
+msgstr "_Вид"
+
+msgid "Show _Sidebar"
+msgstr "Показать _боковую панель"
+
+msgid "Show _Apparent Size"
+msgstr "Показать _кажущийся размер"
+
+msgid "Theme: System"
+msgstr "Тема: Системная"
+
+msgid "Theme: Light"
+msgstr "Тема: Светлая"
+
+msgid "Theme: Dark"
+msgstr "Тема: Тёмная"
+
+msgid "Theme: Live"
+msgstr "Тема: Живая"
+

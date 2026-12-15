@@ -1,0 +1,105 @@
+# VAXP Disk Usage Analyzer — en_US Translation
+msgid ""
+msgstr ""
+"Project-Id-Version: disk-usage 0.1.0\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Disk Usage Analyzer"
+msgstr "Disk Usage Analyzer"
+
+msgid "Disk Usage"
+msgstr "Disk Usage"
+
+msgid "Parent Folder (Backspace)"
+msgstr "Parent Folder (Backspace)"
+
+msgid "Apparent"
+msgstr "Apparent"
+
+msgid "Allocated"
+msgstr "Allocated"
+
+msgid "Toggle Allocated vs Apparent Size"
+msgstr "Toggle Allocated vs Apparent Size"
+
+msgid "Rescan (Ctrl+R)"
+msgstr "Rescan (Ctrl+R)"
+
+msgid "Scan Folder"
+msgstr "Scan Folder"
+
+msgid "Choose Folder to Analyze (Ctrl+O)"
+msgstr "Choose Folder to Analyze (Ctrl+O)"
+
+msgid "files"
+msgstr "files"
+
+msgid "Scanning..."
+msgstr "Scanning..."
+
+msgid "items"
+msgstr "items"
+
+msgid "Select folder"
+msgstr "Select folder"
+
+msgid "CONTENTS (DOUBLE-CLICK TO OPEN)"
+msgstr "CONTENTS (DOUBLE-CLICK TO OPEN)"
+
+msgid "Size"
+msgstr "Size"
+
+msgid "Files"
+msgstr "Files"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "Inspect"
+msgstr "Inspect"
+
+msgid "Show in Files"
+msgstr "Show in Files"
+
+msgid "Confirm Delete"
+msgstr "Confirm Delete"
+
+msgid "Cancel"
+msgstr "Cancel"
+
+msgid "_File"
+msgstr "_File"
+
+msgid "_Scan Folder..."
+msgstr "_Scan Folder..."
+
+msgid "_Rescan"
+msgstr "_Rescan"
+
+msgid "_Quit"
+msgstr "_Quit"
+
+msgid "_View"
+msgstr "_View"
+
+msgid "Show _Sidebar"
+msgstr "Show _Sidebar"
+
+msgid "Show _Apparent Size"
+msgstr "Show _Apparent Size"
+
+msgid "Theme: System"
+msgstr "Theme: System"
+
+msgid "Theme: Light"
+msgstr "Theme: Light"
+
+msgid "Theme: Dark"
+msgstr "Theme: Dark"
+
+msgid "Theme: Live"
+msgstr "Theme: Live"
+

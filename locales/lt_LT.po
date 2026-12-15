@@ -1,0 +1,105 @@
+# VAXP Disk Usage Analyzer — lt_LT Translation
+msgid ""
+msgstr ""
+"Project-Id-Version: disk-usage 0.1.0\n"
+"Language: lt_LT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Disk Usage Analyzer"
+msgstr "Disko naudojimo analizatorius"
+
+msgid "Disk Usage"
+msgstr "Disko naudojimas"
+
+msgid "Parent Folder (Backspace)"
+msgstr "Aukštesnis aplankas (Backspace)"
+
+msgid "Apparent"
+msgstr "Tariamas"
+
+msgid "Allocated"
+msgstr "Priskirtas"
+
+msgid "Toggle Allocated vs Apparent Size"
+msgstr "Perjungti priskirtą ir tariamą dydį"
+
+msgid "Rescan (Ctrl+R)"
+msgstr "Nuskaityti iš naujo (Ctrl+R)"
+
+msgid "Scan Folder"
+msgstr "Nuskaityti aplanką"
+
+msgid "Choose Folder to Analyze (Ctrl+O)"
+msgstr "Pasirinkite aplanką analizei (Ctrl+O)"
+
+msgid "files"
+msgstr "failai"
+
+msgid "Scanning..."
+msgstr "Nuskaitoma..."
+
+msgid "items"
+msgstr "elementai"
+
+msgid "Select folder"
+msgstr "Pasirinkite aplanką"
+
+msgid "CONTENTS (DOUBLE-CLICK TO OPEN)"
+msgstr "TURINYS (DUKART SPUSTELĖKITE, KAD ATIDARYTUMĖTE)"
+
+msgid "Size"
+msgstr "Dydis"
+
+msgid "Files"
+msgstr "Failai"
+
+msgid "Name"
+msgstr "Pavadinimas"
+
+msgid "Inspect"
+msgstr "Tikrinti"
+
+msgid "Show in Files"
+msgstr "Rodyti failų tvarkyklėje"
+
+msgid "Confirm Delete"
+msgstr "Patvirtinti ištrynimą"
+
+msgid "Cancel"
+msgstr "Atšaukti"
+
+msgid "_File"
+msgstr "_Failas"
+
+msgid "_Scan Folder..."
+msgstr "_Nuskaityti aplanką..."
+
+msgid "_Rescan"
+msgstr "_Nuskaityti iš naujo"
+
+msgid "_Quit"
+msgstr "_Išeiti"
+
+msgid "_View"
+msgstr "_Rodinys"
+
+msgid "Show _Sidebar"
+msgstr "Rodyti _šoninę juostą"
+
+msgid "Show _Apparent Size"
+msgstr "Rodyti _tariamą dydį"
+
+msgid "Theme: System"
+msgstr "Tema: Sistemos"
+
+msgid "Theme: Light"
+msgstr "Tema: Šviesi"
+
+msgid "Theme: Dark"
+msgstr "Tema: Tamsi"
+
+msgid "Theme: Live"
+msgstr "Tema: Gyva"
+

@@ -1,0 +1,105 @@
+# VAXP Disk Usage Analyzer — el_GR Translation
+msgid ""
+msgstr ""
+"Project-Id-Version: disk-usage 0.1.0\n"
+"Language: el_GR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Disk Usage Analyzer"
+msgstr "Ανάλυση χρήσης δίσκου"
+
+msgid "Disk Usage"
+msgstr "Χρήση δίσκου"
+
+msgid "Parent Folder (Backspace)"
+msgstr "Γονικός φάκελος (Backspace)"
+
+msgid "Apparent"
+msgstr "Φαινομενικό"
+
+msgid "Allocated"
+msgstr "Δεσμευμένο"
+
+msgid "Toggle Allocated vs Apparent Size"
+msgstr "Εναλλαγή δεσμευμένου έναντι φαινομενικού μεγέθους"
+
+msgid "Rescan (Ctrl+R)"
+msgstr "Επανασάρωση (Ctrl+R)"
+
+msgid "Scan Folder"
+msgstr "Σάρωση φακέλου"
+
+msgid "Choose Folder to Analyze (Ctrl+O)"
+msgstr "Επιλογή φακέλου για ανάλυση (Ctrl+O)"
+
+msgid "files"
+msgstr "αρχεία"
+
+msgid "Scanning..."
+msgstr "Σάρωση..."
+
+msgid "items"
+msgstr "στοιχεία"
+
+msgid "Select folder"
+msgstr "Επιλέξτε φάκελο"
+
+msgid "CONTENTS (DOUBLE-CLICK TO OPEN)"
+msgstr "ΠΕΡΙΕΧΟΜΕΝΑ (ΔΙΠΛΟ ΚΛΙΚ ΓΙΑ ΑΝΟΙΓΜΑ)"
+
+msgid "Size"
+msgstr "Μέγεθος"
+
+msgid "Files"
+msgstr "Αρχεία"
+
+msgid "Name"
+msgstr "Όνομα"
+
+msgid "Inspect"
+msgstr "Επιθεώρηση"
+
+msgid "Show in Files"
+msgstr "Εμφάνιση στα Αρχεία"
+
+msgid "Confirm Delete"
+msgstr "Επιβεβαίωση διαγραφής"
+
+msgid "Cancel"
+msgstr "Ακύρωση"
+
+msgid "_File"
+msgstr "_Αρχείο"
+
+msgid "_Scan Folder..."
+msgstr "_Σάρωση φακέλου..."
+
+msgid "_Rescan"
+msgstr "_Επανασάρωση"
+
+msgid "_Quit"
+msgstr "_Έξοδος"
+
+msgid "_View"
+msgstr "_Προβολή"
+
+msgid "Show _Sidebar"
+msgstr "Εμφάνιση _πλευρικής στήλης"
+
+msgid "Show _Apparent Size"
+msgstr "Εμφάνιση _φαινομενικού μεγέθους"
+
+msgid "Theme: System"
+msgstr "Θέμα: Συστήματος"
+
+msgid "Theme: Light"
+msgstr "Θέμα: Φωτεινό"
+
+msgid "Theme: Dark"
+msgstr "Θέμα: Σκοτεινό"
+
+msgid "Theme: Live"
+msgstr "Θέμα: Ζωντανό"
+

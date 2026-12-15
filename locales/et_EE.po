@@ -1,0 +1,105 @@
+# VAXP Disk Usage Analyzer — et_EE Translation
+msgid ""
+msgstr ""
+"Project-Id-Version: disk-usage 0.1.0\n"
+"Language: et_EE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Disk Usage Analyzer"
+msgstr "Kettakasutuse analüsaator"
+
+msgid "Disk Usage"
+msgstr "Kettakasutus"
+
+msgid "Parent Folder (Backspace)"
+msgstr "Ülemkaust (Backspace)"
+
+msgid "Apparent"
+msgstr "Näiv"
+
+msgid "Allocated"
+msgstr "Eraldatud"
+
+msgid "Toggle Allocated vs Apparent Size"
+msgstr "Lülita eraldatud ja näiva suuruse vahel"
+
+msgid "Rescan (Ctrl+R)"
+msgstr "Skanni uuesti (Ctrl+R)"
+
+msgid "Scan Folder"
+msgstr "Skanni kaust"
+
+msgid "Choose Folder to Analyze (Ctrl+O)"
+msgstr "Vali analüüsitav kaust (Ctrl+O)"
+
+msgid "files"
+msgstr "faili"
+
+msgid "Scanning..."
+msgstr "Skannimine..."
+
+msgid "items"
+msgstr "üksust"
+
+msgid "Select folder"
+msgstr "Vali kaust"
+
+msgid "CONTENTS (DOUBLE-CLICK TO OPEN)"
+msgstr "SISU (AVAMISEKS TOPELTKLÕPS)"
+
+msgid "Size"
+msgstr "Suurus"
+
+msgid "Files"
+msgstr "Failid"
+
+msgid "Name"
+msgstr "Nimi"
+
+msgid "Inspect"
+msgstr "Uuri"
+
+msgid "Show in Files"
+msgstr "Näita failihalduris"
+
+msgid "Confirm Delete"
+msgstr "Kinnita kustutamine"
+
+msgid "Cancel"
+msgstr "Loobu"
+
+msgid "_File"
+msgstr "_Fail"
+
+msgid "_Scan Folder..."
+msgstr "_Skanni kaust..."
+
+msgid "_Rescan"
+msgstr "_Skanni uuesti"
+
+msgid "_Quit"
+msgstr "_Välju"
+
+msgid "_View"
+msgstr "_Vaade"
+
+msgid "Show _Sidebar"
+msgstr "Näita _külgriba"
+
+msgid "Show _Apparent Size"
+msgstr "Näita _näivat suurust"
+
+msgid "Theme: System"
+msgstr "Teema: Süsteem"
+
+msgid "Theme: Light"
+msgstr "Teema: Hele"
+
+msgid "Theme: Dark"
+msgstr "Teema: Tume"
+
+msgid "Theme: Live"
+msgstr "Teema: Reaalajas"
+

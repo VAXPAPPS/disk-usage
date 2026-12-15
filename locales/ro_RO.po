@@ -1,0 +1,105 @@
+# VAXP Disk Usage Analyzer — ro_RO Translation
+msgid ""
+msgstr ""
+"Project-Id-Version: disk-usage 0.1.0\n"
+"Language: ro_RO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Disk Usage Analyzer"
+msgstr "Analizor utilizare disc"
+
+msgid "Disk Usage"
+msgstr "Utilizare disc"
+
+msgid "Parent Folder (Backspace)"
+msgstr "Dosar părinte (Backspace)"
+
+msgid "Apparent"
+msgstr "Aparentă"
+
+msgid "Allocated"
+msgstr "Alocată"
+
+msgid "Toggle Allocated vs Apparent Size"
+msgstr "Comută între dimensiunea alocată și cea aparentă"
+
+msgid "Rescan (Ctrl+R)"
+msgstr "Rescanează (Ctrl+R)"
+
+msgid "Scan Folder"
+msgstr "Scanează dosar"
+
+msgid "Choose Folder to Analyze (Ctrl+O)"
+msgstr "Alege dosarul pentru analiză (Ctrl+O)"
+
+msgid "files"
+msgstr "fișiere"
+
+msgid "Scanning..."
+msgstr "Se scanează..."
+
+msgid "items"
+msgstr "elemente"
+
+msgid "Select folder"
+msgstr "Selectați dosarul"
+
+msgid "CONTENTS (DOUBLE-CLICK TO OPEN)"
+msgstr "CONȚINUT (DUBLU CLIC PENTRU DESCHIDERE)"
+
+msgid "Size"
+msgstr "Dimensiune"
+
+msgid "Files"
+msgstr "Fișiere"
+
+msgid "Name"
+msgstr "Nume"
+
+msgid "Inspect"
+msgstr "Inspectează"
+
+msgid "Show in Files"
+msgstr "Afișează în Fișiere"
+
+msgid "Confirm Delete"
+msgstr "Confirmă ștergerea"
+
+msgid "Cancel"
+msgstr "Anulează"
+
+msgid "_File"
+msgstr "_Fișier"
+
+msgid "_Scan Folder..."
+msgstr "_Scanează dosar..."
+
+msgid "_Rescan"
+msgstr "_Rescanează"
+
+msgid "_Quit"
+msgstr "_Ieșire"
+
+msgid "_View"
+msgstr "_Vizualizare"
+
+msgid "Show _Sidebar"
+msgstr "Afișează _bara laterală"
+
+msgid "Show _Apparent Size"
+msgstr "Afișează dimensiunea _aparentă"
+
+msgid "Theme: System"
+msgstr "Temă: Sistem"
+
+msgid "Theme: Light"
+msgstr "Temă: Luminos"
+
+msgid "Theme: Dark"
+msgstr "Temă: Întunecat"
+
+msgid "Theme: Live"
+msgstr "Temă: Dinamic"
+

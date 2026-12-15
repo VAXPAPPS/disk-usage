@@ -1,0 +1,105 @@
+# VAXP Disk Usage Analyzer — fi_FI Translation
+msgid ""
+msgstr ""
+"Project-Id-Version: disk-usage 0.1.0\n"
+"Language: fi_FI\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Disk Usage Analyzer"
+msgstr "Levynkäytön analysoija"
+
+msgid "Disk Usage"
+msgstr "Levynkäyttö"
+
+msgid "Parent Folder (Backspace)"
+msgstr "Yläkansio (Askelpalautin)"
+
+msgid "Apparent"
+msgstr "Näennäinen"
+
+msgid "Allocated"
+msgstr "Varattu"
+
+msgid "Toggle Allocated vs Apparent Size"
+msgstr "Vaihda varatun ja näennäisen koon välillä"
+
+msgid "Rescan (Ctrl+R)"
+msgstr "Skannaa uudelleen (Ctrl+R)"
+
+msgid "Scan Folder"
+msgstr "Skannaa kansio"
+
+msgid "Choose Folder to Analyze (Ctrl+O)"
+msgstr "Valitse analysoitava kansio (Ctrl+O)"
+
+msgid "files"
+msgstr "tiedostoa"
+
+msgid "Scanning..."
+msgstr "Skannataan..."
+
+msgid "items"
+msgstr "kohdetta"
+
+msgid "Select folder"
+msgstr "Valitse kansio"
+
+msgid "CONTENTS (DOUBLE-CLICK TO OPEN)"
+msgstr "SISÄLTÖ (AVAA KAKSOISNAPSAUTTAMALLA)"
+
+msgid "Size"
+msgstr "Koko"
+
+msgid "Files"
+msgstr "Tiedostot"
+
+msgid "Name"
+msgstr "Nimi"
+
+msgid "Inspect"
+msgstr "Tutki"
+
+msgid "Show in Files"
+msgstr "Näytä Tiedostoissa"
+
+msgid "Confirm Delete"
+msgstr "Vahvista poisto"
+
+msgid "Cancel"
+msgstr "Peruuta"
+
+msgid "_File"
+msgstr "_Tiedosto"
+
+msgid "_Scan Folder..."
+msgstr "_Skannaa kansio..."
+
+msgid "_Rescan"
+msgstr "_Skannaa uudelleen"
+
+msgid "_Quit"
+msgstr "_Lopeta"
+
+msgid "_View"
+msgstr "_Näytä"
+
+msgid "Show _Sidebar"
+msgstr "Näytä _sivupalkki"
+
+msgid "Show _Apparent Size"
+msgstr "Näytä _näennäinen koko"
+
+msgid "Theme: System"
+msgstr "Teema: Järjestelmä"
+
+msgid "Theme: Light"
+msgstr "Teema: Vaalea"
+
+msgid "Theme: Dark"
+msgstr "Teema: Tumma"
+
+msgid "Theme: Live"
+msgstr "Teema: Elävä"
+

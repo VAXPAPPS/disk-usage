@@ -1,0 +1,105 @@
+# VAXP Disk Usage Analyzer — tr_TR Translation
+msgid ""
+msgstr ""
+"Project-Id-Version: disk-usage 0.1.0\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Disk Usage Analyzer"
+msgstr "Disk Kullanımı Çözümleyici"
+
+msgid "Disk Usage"
+msgstr "Disk Kullanımı"
+
+msgid "Parent Folder (Backspace)"
+msgstr "Üst Klasör (Backspace)"
+
+msgid "Apparent"
+msgstr "Görünür"
+
+msgid "Allocated"
+msgstr "Ayrılmış"
+
+msgid "Toggle Allocated vs Apparent Size"
+msgstr "Ayrılmış ve Görünür Boyut Arasında Geçiş Yap"
+
+msgid "Rescan (Ctrl+R)"
+msgstr "Yeniden Tara (Ctrl+R)"
+
+msgid "Scan Folder"
+msgstr "Klasörü Tara"
+
+msgid "Choose Folder to Analyze (Ctrl+O)"
+msgstr "Çözümlenecek Klasörü Seç (Ctrl+O)"
+
+msgid "files"
+msgstr "dosya"
+
+msgid "Scanning..."
+msgstr "Taranıyor..."
+
+msgid "items"
+msgstr "öğe"
+
+msgid "Select folder"
+msgstr "Klasör seç"
+
+msgid "CONTENTS (DOUBLE-CLICK TO OPEN)"
+msgstr "İÇERİK (AÇMAK İÇİN ÇİFT TIKLAYIN)"
+
+msgid "Size"
+msgstr "Boyut"
+
+msgid "Files"
+msgstr "Dosyalar"
+
+msgid "Name"
+msgstr "Ad"
+
+msgid "Inspect"
+msgstr "İncele"
+
+msgid "Show in Files"
+msgstr "Dosyalarda Göster"
+
+msgid "Confirm Delete"
+msgstr "Silmeyi Onayla"
+
+msgid "Cancel"
+msgstr "İptal"
+
+msgid "_File"
+msgstr "_Dosya"
+
+msgid "_Scan Folder..."
+msgstr "_Klasörü Tara..."
+
+msgid "_Rescan"
+msgstr "_Yeniden Tara"
+
+msgid "_Quit"
+msgstr "_Çıkış"
+
+msgid "_View"
+msgstr "_Görünüm"
+
+msgid "Show _Sidebar"
+msgstr "_Kenar Çubuğunu Göster"
+
+msgid "Show _Apparent Size"
+msgstr "_Görünür Boyutu Göster"
+
+msgid "Theme: System"
+msgstr "Tema: Sistem"
+
+msgid "Theme: Light"
+msgstr "Tema: Açık"
+
+msgid "Theme: Dark"
+msgstr "Tema: Koyu"
+
+msgid "Theme: Live"
+msgstr "Tema: Canlı"
+

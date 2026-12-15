@@ -1,0 +1,105 @@
+# VAXP Disk Usage Analyzer — nb_NO Translation
+msgid ""
+msgstr ""
+"Project-Id-Version: disk-usage 0.1.0\n"
+"Language: nb_NO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Disk Usage Analyzer"
+msgstr "Diskbruksanalyse"
+
+msgid "Disk Usage"
+msgstr "Diskbruk"
+
+msgid "Parent Folder (Backspace)"
+msgstr "Overordnet mappe (Backspace)"
+
+msgid "Apparent"
+msgstr "Tilsynelatende"
+
+msgid "Allocated"
+msgstr "Tildelt"
+
+msgid "Toggle Allocated vs Apparent Size"
+msgstr "Bytt mellom tildelt og tilsynelatende størrelse"
+
+msgid "Rescan (Ctrl+R)"
+msgstr "Skann på nytt (Ctrl+R)"
+
+msgid "Scan Folder"
+msgstr "Skann mappe"
+
+msgid "Choose Folder to Analyze (Ctrl+O)"
+msgstr "Velg mappe for analyse (Ctrl+O)"
+
+msgid "files"
+msgstr "filer"
+
+msgid "Scanning..."
+msgstr "Skanner..."
+
+msgid "items"
+msgstr "elementer"
+
+msgid "Select folder"
+msgstr "Velg mappe"
+
+msgid "CONTENTS (DOUBLE-CLICK TO OPEN)"
+msgstr "INNHOLD (DOBBELTKLIKK FOR Å ÅPNE)"
+
+msgid "Size"
+msgstr "Størrelse"
+
+msgid "Files"
+msgstr "Filer"
+
+msgid "Name"
+msgstr "Navn"
+
+msgid "Inspect"
+msgstr "Inspiser"
+
+msgid "Show in Files"
+msgstr "Vis i Filer"
+
+msgid "Confirm Delete"
+msgstr "Bekreft sletting"
+
+msgid "Cancel"
+msgstr "Avbryt"
+
+msgid "_File"
+msgstr "_Fil"
+
+msgid "_Scan Folder..."
+msgstr "_Skann mappe..."
+
+msgid "_Rescan"
+msgstr "_Skann på nytt"
+
+msgid "_Quit"
+msgstr "_Avslutt"
+
+msgid "_View"
+msgstr "_Vis"
+
+msgid "Show _Sidebar"
+msgstr "Vis _sidepanel"
+
+msgid "Show _Apparent Size"
+msgstr "Vis _tilsynelatende størrelse"
+
+msgid "Theme: System"
+msgstr "Tema: System"
+
+msgid "Theme: Light"
+msgstr "Tema: Lys"
+
+msgid "Theme: Dark"
+msgstr "Tema: Mørk"
+
+msgid "Theme: Live"
+msgstr "Tema: Levende"
+
